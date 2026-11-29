@@ -5,13 +5,13 @@ sidebar:
   label: "Shell startup"
 ---
 
-TR-300 4.5 shows a fast report when you open an interactive terminal or log in over SSH. Ordinary commands, scripts and file transfers stay quiet.
+With auto-run enabled, TR-300 shows a report when you open an interactive terminal or log in over SSH. Startup uses Fast by default. Ordinary commands, scripts and file transfers stay quiet.
 
 ## What you see
 
 A local session leads with hardware and utilization. SSH leads with the hostname, the server address you reached and the battery state, when available. When space allows, thin horizontal lines separate groups of related information. Short or narrow windows skip the lines. The report leaves four rows for the prompt and shell messages and shows more detail in taller windows. If the terminal cannot report its dimensions, TR-300 prints a short hostname line.
 
-Run `tr300 --startup` to preview that view. Run `report` for the full table.
+Run `tr300 --startup` to preview the report. Use `tr300 --config` or `report config` to choose Fast or Full for startup. Both modes fit the current terminal. The default for reports you run yourself is a separate setting and starts at Full.
 
 ## Automatic setup
 
@@ -19,7 +19,7 @@ The one-line installers configure startup for your account. Windows Global and t
 
 Windows Global enables Command Prompt for every account. PowerShell startup follows the policy for each PowerShell host. On Windows clients with no policy configured, setup can select `RemoteSigned` for the signed-in account so its local profile loads. Explicit policies take precedence. For an SSH-only Windows account using PowerShell before its profile is configured, run `tr300 install` once if local profiles are permitted.
 
-Run `tr300 install` as your normal user to enable or repair startup. Open a fresh terminal afterward. A PowerShell host with a restrictive execution policy, or a shell launched with profiles disabled, can skip the report.
+Choose **Manage auto-run** in settings or run `tr300 install` as your normal user to enable or repair startup. Open a fresh terminal afterward. A PowerShell host with a restrictive execution policy, or a shell launched with profiles disabled, can skip the report.
 
 ## Keep using the report command
 
@@ -35,8 +35,8 @@ For a portable copy, keep the `report` and `tr300` files together.
 tr300 uninstall
 ```
 
-Choose **Remove auto-run only** to disable the startup report for your account while keeping the tool. Updates and repairs preserve this choice. Choose **Complete** only if you also want to remove the installed product.
+Choose **Remove auto-run only** to disable the startup report for your account while keeping the tool. You can also disable it under **Manage auto-run** in settings. Updates and repairs preserve this choice. Complete uninstall asks for separate confirmation.
 
 If organization policy blocks a startup profile, you can still run `tr300` or `report` manually where the executable itself is allowed.
 
-Checked against [TR-300 v4.5.1](https://github.com/QubeTX/qube-machine-report/releases/tag/v4.5.1).
+Checked against [TR-300 v5.0.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.0.0).

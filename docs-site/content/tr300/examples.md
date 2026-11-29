@@ -15,13 +15,13 @@ tr300
 
 The terminal shows your system information and available hardware readings. No report file is saved.
 
-To show the same summary you see when a terminal opens, run `tr300 --startup`. For a quicker collection with the regular report layout, run the following command.
+To preview what opens with your terminal, run `tr300 --startup`. For a quick report sized to the current window, run the following command.
 
 ```sh
-tr300 --fast
+tr300 fast
 ```
 
-Use the normal report when you need the fullest available detail.
+Use `tr300 --config` to change your interactive default or show a one-time full report. `report --config` opens the same menu.
 
 ## Save a report for support
 
@@ -57,4 +57,4 @@ This uses simple text characters for borders and removes colored output. The rep
 
 For structured output that another program can read, see [Advanced use cases](/tr300/advanced).
 
-Checked against [TR-300 v4.5.1](https://github.com/QubeTX/qube-machine-report/releases/tag/v4.5.1).
+Checked against [TR-300 v5.0.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.0.0).

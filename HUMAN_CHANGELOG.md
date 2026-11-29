@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## November 28, 2026 — TR-300 terminal settings
+
+**Improved**
+
+- The TR-300 guide shows how to set your preferred report, change what runs when a terminal opens, and get a quick report that fits your window.
+
 ## November 24, 2026 — Offline install commands
 
 **Improved**

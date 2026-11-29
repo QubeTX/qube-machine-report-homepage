@@ -141,6 +141,8 @@ installer; never market this as bypassing antivirus or policy.
 
 Each product page on this site markets a separate CLI tool / project. When updating features, commands, install instructions, or capabilities on a product page, **read the actual source repo** to ensure accuracy. **All source repos are public**, so they're always reachable via `gh` / raw GitHub even when no local clone is present.
 
+For each version update, compare changed commands, functions, and features with the built CLI help and its manual pages where supplied. Update the affected product homepage and its pages under `/docs` together. Check command spellings, defaults, examples, and version references against the release before verifying the production pages. Keep the copy short enough to scan.
+
 **Finding the local clone (resolve dynamically — survives new machines / re-wipes).** Clones live under a single `git/` directory in the home folder, named exactly after the repo (lowercase, via GitHub Desktop). So the path is `$HOME/git/<repo-name>` on macOS/Linux and `%USERPROFILE%\git\<repo-name>` (a.k.a. `$HOME\git\<repo-name>`) on Windows. Don't hardcode a full absolute path — derive it from `$HOME` + the repo name:
 
 ```bash
