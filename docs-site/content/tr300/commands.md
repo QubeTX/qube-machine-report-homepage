@@ -13,7 +13,7 @@ Run `tr300` to read a report in the terminal. `report` is an equivalent command 
 | --- | --- | --- |
 | Read a report | `tr300` | Prints the selected default report. The initial setting is Full. |
 | Run a quicker check | `tr300 fast` | Skips slower checks and fits the output to your terminal |
-| Preview terminal startup | `tr300 --startup` | Shows the configured startup report at the current terminal size |
+| Preview terminal startup | `tr300 --startup` | Shows the configured startup report for the current session |
 | Open settings | `tr300 --config` or `tr300 config` | Choose report modes, manage auto-run, or open uninstall options |
 | Save a report | `tr300 --report` | Saves a full Markdown report in Downloads |
 | Name a report | `tr300 --title "Office workstation"` | Changes the report heading |
