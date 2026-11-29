@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.7] - 2026-11-28
+
+### Changed
+
+- Document TR-300 5.0.0 settings, terminal-sized Fast reports, and the new command forms.
+
 ## [1.29.6] - 2026-11-24
 
 ### Changed

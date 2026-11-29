@@ -2,7 +2,7 @@ import ProductInstall from './ProductInstall'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
 export default function Install() {
-  const version = useGitHubVersion('QubeTX/qube-machine-report', '4.5.1')
+  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.0.0')
   const unixCommand = "curl -LsSf https://reports.qubetx.com/install.sh | sh"
 
   const platforms = {
