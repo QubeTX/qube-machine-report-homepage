@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.10] - 2026-12-01
+
+### Changed
+
+- Updated the TR-300 homepage and guides to show how to cycle report modes with Left and Right.
+
 ## [1.29.9] - 2026-12-01
 
 ### Changed

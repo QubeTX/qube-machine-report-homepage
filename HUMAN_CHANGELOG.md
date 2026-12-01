@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Changing report modes
+
+**Improved**
+
+- The settings guide shows how to change a report mode with Left and Right, or press Enter to see every choice.
+
 ## December 1, 2026 — Terminal settings
 
 **Improved**

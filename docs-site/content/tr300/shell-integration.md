@@ -9,7 +9,7 @@ With auto-run enabled, TR-300 shows a report when you open an interactive termin
 
 ## Choose what opens
 
-Open `tr300 config` or `report config`, then use the arrow keys and Enter to choose **Auto-run report mode**.
+Open `tr300 config` or `report config`, highlight **Auto-run report mode**, and press Left or Right to change it. You can also press Enter to open the list.
 
 | Mode | What happens when a terminal opens |
 | --- | --- |
@@ -47,4 +47,4 @@ Choose **Remove auto-run only** to disable the startup report for your account w
 
 If organization policy blocks a startup profile, you can still run `tr300` or `report` manually where the executable itself is allowed.
 
-Checked against [TR-300 v5.2.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.2.0).
+Checked against [TR-300 v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0).
