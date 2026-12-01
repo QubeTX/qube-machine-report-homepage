@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.9] - 2026-12-01
+
+### Changed
+
+- Update the TR-300 homepage and command guides for the keyboard-driven settings screen in 5.2.0.
+
 ## [1.29.8] - 2026-11-30
 
 ### Changed

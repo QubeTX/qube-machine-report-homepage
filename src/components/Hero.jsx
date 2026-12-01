@@ -3,6 +3,6 @@ import { productHeroes } from './productHeroes'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
 export default function Hero() {
-  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.1.0')
+  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.2.0')
   return <ProductHero {...productHeroes['/']} repository="QubeTX/qube-machine-report" version={version} docs="/docs/tr300" />
 }
