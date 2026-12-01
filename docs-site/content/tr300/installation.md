@@ -7,7 +7,9 @@ sidebar:
 
 Installation adds `tr300` and the equivalent `report` command. The recommended installer automatically enables a startup report for your account. Windows Global and the macOS PKG include setup for other accounts. PowerShell startup follows the execution policy on that machine. Windows Corporate lets each user opt in with `tr300 install`.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release. The [offline bundle](#offline-installation) is a fixed snapshot. The startup instructions apply to TR-300 5.0.0. See [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release. The [offline bundle](#offline-installation) is a fixed snapshot. See [source versions](/sources).
+
+Once installed, open a new terminal to see the quick startup report. If you want to change what opens, run `tr300 config` and choose **Auto-run report mode**. See [shell startup](/tr300/shell-integration).
 
 ## Windows
 

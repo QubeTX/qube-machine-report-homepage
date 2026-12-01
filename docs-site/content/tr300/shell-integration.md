@@ -7,11 +7,19 @@ sidebar:
 
 With auto-run enabled, TR-300 shows a report when you open an interactive terminal or log in over SSH. Startup uses Fast by default. Ordinary commands, scripts and file transfers stay quiet.
 
-## What you see
+## Choose what opens
 
-A local session leads with hardware and utilization. SSH leads with the hostname, the server address you reached and the battery state, when available. When space allows, thin horizontal lines separate groups of related information. Short or narrow windows skip the lines. The report leaves four rows for the prompt and shell messages and shows more detail in taller windows. If the terminal cannot report its dimensions, TR-300 prints a short hostname line.
+Open `tr300 config` or `report config`, then choose **Auto-run report mode**.
 
-Run `tr300 --startup` to preview the report. Use `tr300 --config` or `report config` to choose Fast or Full for startup. Both modes fit the current terminal. The default for reports you run yourself is a separate setting and starts at Full.
+| Mode | What happens when a terminal opens |
+| --- | --- |
+| **Fast** (default) | A quick report fits the screen and leaves room for the prompt. |
+| **Full** | The complete table prints and can scroll past the screen. |
+| **Auto** | Recognized local graphical terminals get Full. SSH, text consoles, and unknown terminals get Fast. |
+
+An SSH login gets the screen-sized report in Auto even when the remote machine has a desktop. Run `tr300 --startup` to preview your choice. The default for reports you run yourself is a separate setting and starts at Full.
+
+Fast leads with hardware and utilization in a local session. Over SSH it leads with the hostname, server address, and available battery state. When space allows, thin lines divide related information. If the terminal cannot report its size, Fast prints a short hostname line.
 
 ## Automatic setup
 
@@ -39,4 +47,4 @@ Choose **Remove auto-run only** to disable the startup report for your account w
 
 If organization policy blocks a startup profile, you can still run `tr300` or `report` manually where the executable itself is allowed.
 
-Checked against [TR-300 v5.0.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.0.0).
+Checked against [TR-300 v5.1.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.1.0).

@@ -13,7 +13,7 @@ Run `tr300` to read a report in the terminal. `report` is an equivalent command 
 | --- | --- | --- |
 | Read a report | `tr300` | Prints the selected default report. The initial setting is Full. |
 | Run a quicker check | `tr300 fast` | Skips slower checks and fits the output to your terminal |
-| Preview terminal startup | `tr300 --startup` | Shows the configured startup report at the current terminal size |
+| Preview terminal startup | `tr300 --startup` | Shows the configured startup report for the current session |
 | Open settings | `tr300 --config` or `tr300 config` | Choose report modes, manage auto-run, or open uninstall options |
 | Save a report | `tr300 --report` | Saves a full Markdown report in Downloads |
 | Name a report | `tr300 --title "Office workstation"` | Changes the report heading |
@@ -64,4 +64,4 @@ See [Installation](/tr300/installation#updates-and-repairs) before changing an i
 
 For the same full reference, run `report help` or `report --help`. On Unix, TR-300 provides `tr300(1)` and `report(1)` manual pages.
 
-Checked against [TR-300 v5.0.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.0.0).
+Checked against [TR-300 v5.1.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.1.0).
