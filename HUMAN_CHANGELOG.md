@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## November 30, 2026 — Terminal startup options
+
+**Improved**
+
+- The installation guide shows how to keep startup reports short, always see the full report, or let TR-300 choose when you open a terminal.
+
 ## November 28, 2026 — TR-300 terminal settings
 
 **Improved**
