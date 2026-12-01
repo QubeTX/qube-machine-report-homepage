@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Terminal settings
+
+**Improved**
+
+- The guides show how to move through settings with the arrow keys and save a choice with Enter.
+
 ## November 30, 2026 — Terminal startup options
 
 **Improved**

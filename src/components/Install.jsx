@@ -2,7 +2,7 @@ import ProductInstall from './ProductInstall'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
 export default function Install() {
-  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.1.0')
+  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.2.0')
   const unixCommand = "curl -LsSf https://reports.qubetx.com/install.sh | sh"
 
   const platforms = {
@@ -43,7 +43,7 @@ export default function Install() {
       installEffect="Installs tr300 and report for your account and enables adaptive reports in new terminals and interactive SSH sessions."
       shortEffect="User startup reports"
       firstCommands={<><code>tr300</code> or <code>report</code></>}
-      firstRun={<>Open a new terminal for the quick startup report, or run <code>tr300</code> for a full report. To change what opens automatically, run <code>tr300 config</code>.</>}
+      firstRun={<>Open a new terminal for the quick startup report, or run <code>tr300</code> for a full report. Choose what opens automatically with the arrow keys in <code>tr300 config</code>.</>}
       maintenanceNote="If Windows policy blocks an update, follow the matching manual-installer link in the diagnostic."
       firstRunGuide="/docs/tr300/examples"
     />
