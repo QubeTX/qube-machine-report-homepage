@@ -7,7 +7,7 @@ sidebar:
 
 Run `tr300` to read a report in the terminal. `report` is an equivalent command and accepts all the same options and actions.
 
-Open `tr300 config` or `report --config` to see your current settings. Move with the arrow keys and press Enter to choose. Esc goes back one screen or closes settings. Changes take effect when you select a value.
+Open `tr300 config` or `report --config` to see your current settings. Use Up/Down to move between settings. On **Default report** or **Auto-run report mode**, press Left or Right to cycle through values and save immediately. Enter opens the list of choices. Within a list, Left/Right moves the highlight, Enter selects, and Esc goes back.
 
 ## Common commands
 
@@ -66,4 +66,4 @@ See [Installation](/tr300/installation#updates-and-repairs) before changing an i
 
 For the same full reference, run `report help` or `report --help`. On Unix, TR-300 provides `tr300(1)` and `report(1)` manual pages.
 
-Checked against [TR-300 v5.2.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.2.0).
+Checked against [TR-300 v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0).
