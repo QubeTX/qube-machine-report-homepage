@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.17] - 2026-12-02
+
+### Changed
+
+- Document direct, same-edition MSI recovery when the ND-300 4.1.0 or 4.1.1 updater displays Windows Installer command options.
+
 ## [1.29.16] - 2026-12-01
 
 ### Changed
