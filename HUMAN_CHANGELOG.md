@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Larger product logos
+
+**Improved**
+
+- Each product logo is larger and easier to recognize above the page title.
+
 ## December 1, 2026 — Changing report modes
 
 **Improved**
