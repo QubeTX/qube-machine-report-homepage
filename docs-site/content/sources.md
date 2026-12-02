@@ -10,7 +10,7 @@ The TR-300 guides describe the 5.3.0 release and its command help. The ND-300 an
 | Tool | Documented release | Source commit |
 | --- | --- | --- |
 | TR-300 | [v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0) | [`3f2799c0fb71`](https://github.com/QubeTX/qube-machine-report/tree/3f2799c0fb71b0f4fe30594356fc2c368f2e0665) |
-| ND-300 | [v4.1.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.1) | [release source](https://github.com/QubeTX/qube-network-diagnostics/tree/v4.1.1) |
+| ND-300 | [v4.1.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.1) | [`1699e5607d46`](https://github.com/QubeTX/qube-network-diagnostics/tree/1699e5607d4654393fb55bd3d756cf156b289107) |
 | SD-300 | [v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0) | [`1d66a461b3e4`](https://github.com/QubeTX/qube-system-diagnostics/tree/1d66a461b3e499e067b6c15658b04a8cde89671d) |
 
 
