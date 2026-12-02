@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.18] - 2026-12-02
+
+### Changed
+
+- Update ND-300 downloads and manuals for 4.1.2, including the technician shortcuts, offline reading guide and corrected Windows MSI updater.
+
 ## [1.29.17] - 2026-12-02
 
 ### Changed
