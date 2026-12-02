@@ -7,7 +7,7 @@ sidebar:
 
 The package installs `nd300` and the standalone `speedqx` speed test together.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.0.1; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.0; see [source versions](/sources).
 
 ## Windows
 
@@ -30,6 +30,10 @@ Choose the scope first: your account or all users. EXE opens a setup wizard; MSI
 | Your account — Corporate | [MSI](https://github.com/QubeTX/qube-network-diagnostics/releases/latest/download/nd300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-network-diagnostics/releases/latest/download/nd300-x86_64-pc-windows-msvc-corporate-setup.exe) |
 
 Double-click the chosen file and follow its prompts. These Windows packages are x64; Windows ARM64 is not included. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
+
+### Updating a Windows MSI
+
+Run `nd300 update` to update through the registered MSI edition. ND-300 shows elapsed time while Windows Installer runs and records a private log of installer actions. Keep the log path if a step takes unusually long. After setup, ND-300 checks the installed versions of both `nd300` and `speedqx`.
 
 ### Portable Windows copy
 

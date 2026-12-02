@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.15] - 2026-12-01
+
+### Changed
+
+- Document the ND-300 4.1.0 live technician report, account settings and Windows installer progress. Update the online version labels and check both installed commands in the installation wrappers.
+
 ## [1.29.14] - 2026-12-01
 
 ### Changed

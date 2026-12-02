@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Browsing network readings
+
+**Improved**
+
+- The network diagnostics guides show how to navigate readings as they arrive, choose report preferences, and check that both commands are ready after an update.
+
 ## December 1, 2026 — Larger cube and pocketknife
 
 **Improved**
