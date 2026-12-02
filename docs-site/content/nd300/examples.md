@@ -51,4 +51,4 @@ The report uses your title. To simplify its appearance, add `--ascii --no-color`
 
 If a setting needs to change, read [DNS changes and recovery](/nd300/recovery) first. Those commands can interrupt the connection.
 
-Checked against [ND-300 v4.1.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.0).
+Checked against [ND-300 v4.1.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.1).
