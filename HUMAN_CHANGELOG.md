@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — A shorter toolkit header
+
+**Improved**
+
+- The download button is easier to find. You can see the included versions and supported computers under “What’s included.”
+
 ## December 1, 2026 — Larger product logos
 
 **Improved**

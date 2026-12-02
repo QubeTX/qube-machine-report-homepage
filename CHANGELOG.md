@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.12] - 2026-12-01
+
+### Changed
+
+- Moved the Offline Toolkit release, platform, and setup details below the hero and matched its loading placeholder to the shorter header.
+
 ## [1.29.11] - 2026-12-01
 
 ### Changed

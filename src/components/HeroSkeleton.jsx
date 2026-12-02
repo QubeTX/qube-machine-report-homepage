@@ -1,6 +1,5 @@
 import useMediaQuery from '../hooks/useMediaQuery'
 import HeroArtwork from './HeroArtwork'
-import { ToolkitNotes, ToolkitSnapshot } from './OfflineToolkitDetails'
 import { heroBrand, heroFrame, heroHeader, heroLayout, heroRows } from './heroLayout'
 import { productHeroes } from './productHeroes'
 
@@ -32,18 +31,13 @@ export default function HeroSkeleton({ path }) {
         <div style={{ ...layout.title, color: 'var(--line)', textWrap: 'balance', transform: toolkit ? undefined : 'scaleX(1.06)' }}>{product}</div>
       </div>
       <div aria-hidden="true" style={layout.details}>
-        <div>
-          <p style={layout.introduction}><span style={textBar}>{introduction[0]}</span><br /><span style={textBar}>{introduction[1]}</span></p>
-          {toolkit && <div style={{ marginTop: '1.5rem', maxWidth: '60ch' }}><ToolkitNotes textStyle={textBar} /></div>}
-        </div>
+        <p style={layout.introduction}><span style={textBar}>{introduction[0]}</span><br /><span style={textBar}>{introduction[1]}</span></p>
         <div style={{ justifySelf: mobile ? 'start' : 'end', maxWidth: '100%' }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
             <span style={actionOutline}>{toolkit ? 'Download toolkit (.ZIP)' : `Install ${product}`} &nbsp;↓</span>
             <span style={actionOutline}>{toolkit ? 'Tools included' : 'Read documentation'} &nbsp;↗</span>
           </div>
-          {toolkit
-            ? <ToolkitSnapshot textStyle={textBar} />
-            : <div style={{ display: 'grid', alignItems: 'center', marginTop: '0.75rem', minHeight: '44px' }}><span style={{ width: 'min(17rem, 80%)', height: '0.35rem', background: 'var(--line)' }} /></div>}
+          {!toolkit && <div style={{ display: 'grid', alignItems: 'center', marginTop: '0.75rem', minHeight: '44px' }}><span style={{ width: 'min(17rem, 80%)', height: '0.35rem', background: 'var(--line)' }} /></div>}
         </div>
       </div>
     </div>
