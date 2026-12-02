@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Interpreting network checks
+
+**Improved**
+
+- The network guides show where to find ping, scan related technician readings together, and open explanations when you need them.
+
 ## December 1, 2026 — Browsing network readings
 
 **Improved**

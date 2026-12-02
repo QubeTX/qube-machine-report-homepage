@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.16] - 2026-12-01
+
+### Changed
+
+- Update the ND-300 guides and online version labels for 4.1.1. Document standard and fast ping readings, the grouped technician report, raw evidence, expanded printing and offline interpretation guides.
+
 ## [1.29.15] - 2026-12-01
 
 ### Changed
