@@ -7,12 +7,11 @@ const marks = {
 export default function HeroArtwork({ product, mobile, color = 'var(--fg-bone)' }) {
   const artwork = marks[product]
   if (artwork) {
-    const wide = product === 'ND-300'
-    const width = wide
-      ? (mobile ? '175px' : 'min(clamp(175px, 17.5vw, 262.5px), 33.75vh)')
-      : (mobile ? '90px' : 'min(clamp(90px, 8.75vw, 135px), 12.5vh)')
+    const dimensions = product === 'ND-300'
+      ? { width: mobile ? '175px' : 'min(clamp(175px, 17.5vw, 262.5px), 33.75vh)', aspectRatio: '153 / 57' }
+      : { height: mobile ? '128px' : 'min(clamp(128px, 12.5vw, 192px), 18vh)', aspectRatio: product === 'Offline toolkit' ? '168 / 134' : '1' }
     const mask = `url('${artwork}') center / contain no-repeat`
-    return <div style={{ width, aspectRatio: wide ? '153 / 57' : '1', background: color, mask, WebkitMask: mask }} />
+    return <div style={{ ...dimensions, background: color, mask, WebkitMask: mask }} />
   }
   const width = mobile ? '50px' : 'min(clamp(50px, 5vw, 75px), 6.25vh)'
   const height = mobile ? '100px' : 'min(clamp(100px, 10vw, 150px), 12.5vh)'

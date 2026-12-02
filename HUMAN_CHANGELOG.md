@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Larger cube and pocketknife
+
+**Improved**
+
+- The cube and pocketknife are larger above their page titles, making the lettering and folding tools easier to see.
+
 ## December 1, 2026 — Simpler product headers
 
 **Removed**
