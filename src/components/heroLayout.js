@@ -8,6 +8,7 @@ export function heroLayout(mobile, toolkit) {
     ? (mobile ? 'clamp(3.5rem, 12vw, 12rem)' : 'clamp(3.5rem, min(12vw, 16vh), 12rem)')
     : (mobile ? 'clamp(4rem, 22.2vw, 24rem)' : 'clamp(4rem, min(22.2vw, 40vh), 24rem)')
   return {
+    actions: { display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifySelf: mobile ? 'start' : 'end', maxWidth: '100%' },
     center: { display: 'grid', justifyItems: 'center', alignContent: 'center', gap: mobile ? '2rem' : 'clamp(0.75rem, 3vh, 2.5rem)', padding: mobile ? '2rem 0' : 'clamp(0.5rem, 2vh, 1.5rem) 0' },
     title: { fontFamily: 'var(--font-hero)', fontWeight: 400, fontSize: titleSize, lineHeight: 0.84, letterSpacing: '-0.065em', textTransform: 'uppercase', textAlign: 'center', width: '100%', outline: 'none' },
     details: { display: 'grid', gridTemplateColumns: mobile ? 'minmax(0, 1fr)' : 'minmax(0, 1fr) minmax(0, 1fr)', alignItems: mobile ? 'start' : 'end', gap: '2rem clamp(2rem, 6vw, 7rem)', paddingTop: '1rem' },

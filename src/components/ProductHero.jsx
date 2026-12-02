@@ -9,7 +9,7 @@ import PageNavigationContext from '../hooks/pageNavigationContext'
 
 const ease = [0.22, 1, 0.36, 1]
 
-export default function ProductHero({ product, category, introduction, version, repository, docs, download }) {
+export default function ProductHero({ product, category, introduction, docs, download }) {
   const reduced = useReducedMotion()
   const navigated = useContext(PageNavigationContext)
   const quietEntrance = reduced || navigated
@@ -40,12 +40,9 @@ export default function ProductHero({ product, category, introduction, version, 
       <motion.div initial={quietEntrance ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease, delay: 0.22 }}
         style={layout.details}>
         <p style={layout.introduction}>{introduction[0]}<br />{introduction[1]}</p>
-        <div style={{ justifySelf: mobile ? 'start' : 'end', maxWidth: '100%' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-            <ActionLink primary href={download || '#install'}>{download ? 'Download toolkit (.ZIP)' : `Install ${product}`} <span aria-hidden="true">&nbsp;↓</span></ActionLink>
-            <ActionLink href={docs}>{download ? 'Tools included' : 'Read documentation'} <span aria-hidden="true">&nbsp;↗</span></ActionLink>
-          </div>
-          {version && <a href={`https://github.com/${repository}/releases/latest`} style={{ marginTop: '0.75rem', display: 'inline-flex', alignItems: 'center', minHeight: '44px', fontFamily: 'var(--font-mono)', fontSize: '0.8125rem', color: 'var(--fg-dim)' }}>Release {version} · Windows, macOS & Linux</a>}
+        <div style={layout.actions}>
+          <ActionLink primary href={download || '#install'}>{download ? 'Download toolkit (.ZIP)' : `Install ${product}`} <span aria-hidden="true">&nbsp;↓</span></ActionLink>
+          <ActionLink href={docs}>{download ? 'Tools included' : 'Read documentation'} <span aria-hidden="true">&nbsp;↗</span></ActionLink>
         </div>
       </motion.div>
     </div>

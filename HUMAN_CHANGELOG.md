@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 1, 2026 — Simpler product headers
+
+**Removed**
+
+- Each tool’s header now ends with its install and documentation buttons, making both easier to spot.
+
 ## December 1, 2026 — A shorter toolkit header
 
 **Improved**

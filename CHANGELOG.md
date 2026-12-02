@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.13] - 2026-12-01
+
+### Removed
+
+- Removed the release and platform link beneath the header actions on TR-300, ND-300, and SD-300, along with its loading placeholder.
+
 ## [1.29.12] - 2026-12-01
 
 ### Changed

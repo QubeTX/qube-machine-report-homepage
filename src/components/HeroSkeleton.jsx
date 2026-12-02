@@ -32,12 +32,9 @@ export default function HeroSkeleton({ path }) {
       </div>
       <div aria-hidden="true" style={layout.details}>
         <p style={layout.introduction}><span style={textBar}>{introduction[0]}</span><br /><span style={textBar}>{introduction[1]}</span></p>
-        <div style={{ justifySelf: mobile ? 'start' : 'end', maxWidth: '100%' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-            <span style={actionOutline}>{toolkit ? 'Download toolkit (.ZIP)' : `Install ${product}`} &nbsp;↓</span>
-            <span style={actionOutline}>{toolkit ? 'Tools included' : 'Read documentation'} &nbsp;↗</span>
-          </div>
-          {!toolkit && <div style={{ display: 'grid', alignItems: 'center', marginTop: '0.75rem', minHeight: '44px' }}><span style={{ width: 'min(17rem, 80%)', height: '0.35rem', background: 'var(--line)' }} /></div>}
+        <div style={layout.actions}>
+          <span style={actionOutline}>{toolkit ? 'Download toolkit (.ZIP)' : `Install ${product}`} &nbsp;↓</span>
+          <span style={actionOutline}>{toolkit ? 'Tools included' : 'Read documentation'} &nbsp;↗</span>
         </div>
       </div>
     </div>

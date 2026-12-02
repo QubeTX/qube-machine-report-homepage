@@ -158,8 +158,8 @@ arrange the command, first run, native installers and maintenance. Keep every
 installer choice visible, preserve 44px control targets and link to the per-tool
 guides for details. Allow natural page scrolling when enlarged text needs room.
 
-Product heroes share `ProductHero.jsx`: product art, a short serif introduction,
-installation and documentation actions together, and one current-release link.
+Product heroes share `ProductHero.jsx`. Below the artwork and title, each header
+ends with a short serif introduction and two primary navigation choices.
 The shared hero fills the viewport width and uses a viewport-height grid with
 height-aware title/art sizing and gaps, retaining bottom padding on desktop.
 Allow natural growth when small screens or enlarged text need more room.
