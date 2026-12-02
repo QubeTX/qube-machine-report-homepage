@@ -63,3 +63,8 @@ The `dual_stack` result means both IPv4 and IPv6 connectivity were actually veri
 For the next step, see [Basic use cases](/nd300/examples), [Advanced use cases](/nd300/advanced), or [DNS changes and recovery](/nd300/recovery).
 
 Checked against [ND-300 v4.0.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.0.1).
+
+
+## Incomplete readings
+
+The technician report keeps results that finish before the time limit. It identifies unfinished checks and measurements interrupted by a change to the observed network path. For ping readings, inspect the target and counts to distinguish actual loss from a utility that could not run or finish. Bufferbloat reports idle latency separately. Each loaded direction requires observed transfers during the latency probes, and an overall grade requires both directions.

@@ -31,6 +31,10 @@ Choose the scope first: your account or all users. EXE opens a setup wizard; MSI
 
 Double-click the chosen file and follow its prompts. These Windows packages are x64; Windows ARM64 is not included. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
 
+### Updating a Windows MSI
+
+Run `nd300 update` to update through the registered MSI edition. ND-300 shows elapsed time while Windows Installer runs and records a private log of installer actions. Keep the log path if a step takes unusually long. After setup, ND-300 checks the installed versions of both `nd300` and `speedqx`.
+
 ### Portable Windows copy
 
 Extract [nd300-x86_64-pc-windows-msvc.zip](https://github.com/QubeTX/qube-network-diagnostics/releases/latest/download/nd300-x86_64-pc-windows-msvc.zip), open PowerShell in that folder, and run `./nd300.exe --fast` for a first check without a speed test. Keep `speedqx` beside `nd300`; both commands are included in the same package. A portable copy runs from its extracted folder. It does not create a menu shortcut or make the command available in every terminal folder.

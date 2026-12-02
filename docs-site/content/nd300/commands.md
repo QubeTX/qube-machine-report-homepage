@@ -28,11 +28,26 @@ nd300 --tech --fast
 
 The result includes detailed network checks without the speed test. See [Read the diagnostics](/nd300/diagnostics) to interpret them. For speed testing alone, use [SpeedQX](/nd300/speedqx).
 
+## Browse a live technician report
+
+Run `nd300 -t` to open the keyboard-driven report. The overview shows issues first. Use the arrows or j/k to select a section, Enter to open it, Esc to return, / to search, and ? for keyboard help. Results appear while checks run. After completion, press p to print the report into scrollback or q to close it.
+
+A narrow terminal gives each reading the full width. Wider windows show the section list beside the report. A large terminal also shows the selected evidence. Resize the window at any time.
+
+Use `nd300 -t --plain` for the text report or `nd300 -t --json` in a script. Redirecting output automatically prints a report.
+
+## Account settings
+
+Open `nd300 config` or `nd300 --config` to change the interactive technician display, character set, color, and speed-test defaults. Use Left/Right to cycle values or Enter to open a choice. These settings apply to your account. Recovery commands and automated reports use their own options.
+
 ## Diagnostic and output options
 
 | Option | What it does |
 | --- | --- |
-| `-t`, `--tech` | Adds detailed network checks and results |
+| `-t`, `--tech` | Opens the live technician report in a terminal |
+| `--plain` | Prints the technician report to scrollback |
+| `-t --tui` | Opens the live view even when your settings prefer plain reports |
+| `--speed` | Includes the speed test even when your settings usually skip it |
 | `--fast` | Skips the speed test; other network checks still run |
 | `--deep` | Selects the longer speed profile, with a five-minute limit |
 | `--max-bytes <BYTES>` | Sets the test-data limit; defaults are 5 GB for Quick and 20 GB for Deep |
