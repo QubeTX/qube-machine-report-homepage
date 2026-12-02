@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 2, 2026 — Windows installer help
+
+**Improved**
+
+- The network tool’s installation guide explains how to finish an update if Windows opens a list of installer options.
+
 ## December 1, 2026 — Interpreting network checks
 
 **Improved**
