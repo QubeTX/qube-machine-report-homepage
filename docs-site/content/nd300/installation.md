@@ -7,7 +7,7 @@ sidebar:
 
 The package installs `nd300` and the standalone `speedqx` speed test together.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.1; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.2; see [source versions](/sources).
 
 ## Windows
 
@@ -145,7 +145,7 @@ To update a disconnected computer, use the included installer that matches its e
 
 ## Updates and repairs
 
-**Windows Installer opens a list of command options.** Versions 4.1.0 and 4.1.1 can open that dialog when the registered folder contains a space, including the standard Global installation in Program Files. Close the dialog, then open the [MSI for your installed edition](#windows) directly. For a custom installation, select the existing folder. Approve the Windows administrator prompt for a Global install. After setup, run `nd300 --version` and `speedqx --version` to verify both tools. [4.1.1 release notes](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.1)
+**Windows Installer opens a list of command options.** Versions 4.1.0 and 4.1.1 can open that dialog when the registered folder contains a space, including the standard Global installation in Program Files. Close the dialog, then open the [MSI for your installed edition](#windows) directly. For a custom installation, select the existing folder. Approve the Windows administrator prompt for a Global install. After setup, run `nd300 --version` and `speedqx --version` to verify both tools. The updater shipped in 4.1.2 corrects this for subsequent updates. [Release notes](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2)
 
 `speedqx update` uses ND-300's updater. Updates need internet. When the existing installation can be verified, the updater keeps its format, edition, account or all-user setting, and location. For example, an MSI installation stays MSI. If installation records conflict or a security policy blocks the update, it keeps the working installation and explains how to continue manually.
 

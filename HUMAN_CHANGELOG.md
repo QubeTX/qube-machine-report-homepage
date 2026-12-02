@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 2, 2026 — Network report help
+
+**Improved**
+
+- Find the shortcuts for inspecting measurements and printing a finished report, the offline manual and instructions for updating older Windows installations.
+
 ## December 2, 2026 — Windows installer help
 
 **Improved**

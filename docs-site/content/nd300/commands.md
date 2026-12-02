@@ -30,13 +30,13 @@ The result includes detailed network checks without the speed test. See [Read th
 
 ## Browse a live technician report
 
-Run `nd300 -t` to open the keyboard-driven report. The overview shows issues first. Use the arrows or j/k to select a section, Enter to open it, Esc to return, / to search, and ? for keyboard help. Results appear while checks run. After completion, press p to print the report into scrollback or q to close it.
+Run `nd300 -t` to open the keyboard-driven report. The overview shows issues first. Use the arrows or j/k to select a section, Enter to open it, Esc to return, / to search, and ? for keyboard help. Results appear while checks run. After completion, press **p** or **P** to close the report and print it to terminal scrollback. Press **q** to close it without printing.
 
-The overview groups connection, performance and reachability readings beneath any issues. Open a section to see related values together. Narrow terminals show one pane at a time. Wider windows keep the section list visible and give more space to measurements. Press **r** for raw evidence or **i** for the section guide. Esc returns to your reading.
+The overview groups connection, performance and reachability readings beneath any issues. Open a section to see related values together. Narrow terminals show one pane at a time. Wider windows keep the section list visible and give more space to measurements. Press **r** or **R** in a section with collected measurements to toggle raw evidence or **i** for the section guide. Esc returns to your reading.
 
 Use `nd300 -t --plain` for the compact text report, `nd300 -t --plain --verbose` for the expanded export, or `nd300 -t --json` for all collected fields. Redirecting output automatically prints a report.
 
-Run `nd300 explain` to list the offline reading guides. For example, `nd300 explain ping` covers RTT and packet loss, and `nd300 explain ports` explains what a successful TCP connection measures.
+Run `nd300 explain` to list the offline reading guides. The release archive also includes the Unix manual. From the extracted archive, run `man ./man/nd300-explain.1`, or use `man nd300-explain` after installing the manual pages. For example, `nd300 explain ping` covers RTT and packet loss, and `nd300 explain ports` explains what a successful TCP connection measures.
 
 ## Account settings
 
@@ -80,4 +80,4 @@ DNS changes and the fix flow need administrator privileges. `-y` or `--yes` can 
 
 The older forms remain available: `-d`/`--dns`, `-c`/`--clear-dns`, `-f`/`--fix`, `--update`, and `--uninstall`. Prefer the named commands in new instructions and scripts.
 
-Checked against [ND-300 v4.1.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.1).
+Checked against [ND-300 v4.1.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2).
