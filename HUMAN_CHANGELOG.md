@@ -14,6 +14,30 @@ For the technical version with versions, file paths, and release details, see CH
 
 - The network diagnostics guides show how to navigate readings as they arrive, choose report preferences, and check that both commands are ready after an update.
 
+## December 1, 2026 — Larger cube and pocketknife
+
+**Improved**
+
+- The cube and pocketknife are larger above their page titles, making the lettering and folding tools easier to see.
+
+## December 1, 2026 — Simpler product headers
+
+**Removed**
+
+- Each tool’s header now ends with its install and documentation buttons, making both easier to spot.
+
+## December 1, 2026 — A shorter toolkit header
+
+**Improved**
+
+- The download button is easier to find. You can see the included versions and supported computers under “What’s included.”
+
+## December 1, 2026 — Larger product logos
+
+**Improved**
+
+- Each product logo is larger and easier to recognize above the page title.
+
 ## December 1, 2026 — Changing report modes
 
 **Improved**

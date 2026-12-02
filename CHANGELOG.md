@@ -4,11 +4,35 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [1.29.11] - 2026-12-01
+## [1.29.15] - 2026-12-01
 
 ### Changed
 
 - Document the ND-300 4.1.0 live technician report, account settings and Windows installer progress. Update the online version labels and check both installed commands in the installation wrappers.
+
+## [1.29.14] - 2026-12-01
+
+### Changed
+
+- Increased the SD-300 and Offline Toolkit hero artwork heights and sized the toolkit mask to the SVG’s native aspect ratio.
+
+## [1.29.13] - 2026-12-01
+
+### Removed
+
+- Removed the release and platform link beneath the header actions on TR-300, ND-300, and SD-300, along with its loading placeholder.
+
+## [1.29.12] - 2026-12-01
+
+### Changed
+
+- Moved the Offline Toolkit release, platform, and setup details below the hero and matched its loading placeholder to the shorter header.
+
+## [1.29.11] - 2026-12-01
+
+### Changed
+
+- Increased the TR-300, ND-300, SD-300, and Offline Toolkit hero artwork dimensions by 25% on desktop and mobile.
 
 ## [1.29.10] - 2026-12-01
 
