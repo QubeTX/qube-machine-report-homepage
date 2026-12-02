@@ -79,6 +79,6 @@ The documented release uses Methodology v5. It excludes a two-second warm-up, tr
 
 A reported repeatable ceiling requires two non-overlapping three-second windows within 10% of each other. This is an observed transfer rate, not a guarantee of line capacity or absolute accuracy. Idle latency uses the median round-trip time to the common Cloudflare reference. Failed HTTP requests are recorded separately; they are not presented as UDP packet loss.
 
-For calculation and validity rules, read the published [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/d76af2b2e282440e2e28c31c8b05d5d8833f458f/METHODOLOGY.md). Keep the method version and qualification labels when comparing saved results.
+For calculation and validity rules, read the published [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.1.0/METHODOLOGY.md). Keep the method version and qualification labels when comparing saved results.
 
-Checked against [ND-300 v4.0.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.0.1).
+Checked against [ND-300 v4.1.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.0).
