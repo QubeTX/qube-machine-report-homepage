@@ -51,4 +51,4 @@ DNS translates names such as website addresses into network addresses. If DNS fa
 
 On an organization-managed network, a private DNS server or VPN may be required to reach internal services. Read [DNS changes and recovery](/nd300/recovery) before clearing saved lookups or choosing another server. Start with the specific failure rather than running a broad reset.
 
-Checked against [ND-300 v4.1.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2).
+Checked against [ND-300 v4.1.3](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3).

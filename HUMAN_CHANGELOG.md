@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 3, 2026 — Windows installation help
+
+**Improved**
+
+- The network diagnostics guide explains how to install the tool when Windows says there is no copy to repair.
+
 ## December 2, 2026 — Network report help
 
 **Improved**
