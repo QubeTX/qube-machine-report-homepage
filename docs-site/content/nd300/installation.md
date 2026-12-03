@@ -7,7 +7,7 @@ sidebar:
 
 The package installs `nd300` and the standalone `speedqx` speed test together.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.2; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.3; see [source versions](/sources).
 
 ## Windows
 
@@ -144,6 +144,8 @@ You do not need to download a compiler to install these files. Internet tests an
 To update a disconnected computer, use the included installer that matches its existing format and edition. For a portable copy, extract the new release into a separate folder and keep the old copy until the new one works. Keep each release's files together. Read [Updates and repairs](#updates-and-repairs) before changing installation methods.
 
 ## Updates and repairs
+
+**Setup says this version is not installed.** A repair request needs an existing installation of that exact MSI product. For a first install or major upgrade, run the Global or Corporate MSI normally. For a managed deployment, use `msiexec /i "package.msi"` with the matching package and omit `REINSTALL` and `REINSTALLMODE`. Older packages could report error 2753 for this case. [Windows installer fix](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3)
 
 **Windows Installer opens a list of command options.** Versions 4.1.0 and 4.1.1 can open that dialog when the registered folder contains a space, including the standard Global installation in Program Files. Close the dialog, then open the [MSI for your installed edition](#windows) directly. For a custom installation, select the existing folder. Approve the Windows administrator prompt for a Global install. After setup, run `nd300 --version` and `speedqx --version` to verify both tools. The updater shipped in 4.1.2 corrects this for subsequent updates. [Release notes](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2)
 

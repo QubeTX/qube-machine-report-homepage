@@ -5,12 +5,12 @@ sidebar:
   label: Source versions
 ---
 
-The TR-300 guides describe the 5.3.0 release and its command help. The ND-300 and SpeedQX guides were checked against the 4.1.2 release and its command help on December 2, 2026. The SD-300 guides were checked on October 12, 2026.
+The TR-300 guides describe the 5.3.0 release and its command help. The ND-300 and SpeedQX guides were checked against the 4.1.3 release and its command help on December 3, 2026. The SD-300 guides were checked on October 12, 2026.
 
 | Tool | Documented release | Source commit |
 | --- | --- | --- |
 | TR-300 | [v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0) | [`3f2799c0fb71`](https://github.com/QubeTX/qube-machine-report/tree/3f2799c0fb71b0f4fe30594356fc2c368f2e0665) |
-| ND-300 | [v4.1.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2) | [`6891ce71c5b3`](https://github.com/QubeTX/qube-network-diagnostics/tree/6891ce71c5b35c649b89382ad7c217b92da54547) |
+| ND-300 | [v4.1.3](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3) | [`5342f90dc48a`](https://github.com/QubeTX/qube-network-diagnostics/tree/5342f90dc48a40a7de524b6c321499fbcfcf0185) |
 | SD-300 | [v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0) | [`1d66a461b3e4`](https://github.com/QubeTX/qube-system-diagnostics/tree/1d66a461b3e499e067b6c15658b04a8cde89671d) |
 
 
