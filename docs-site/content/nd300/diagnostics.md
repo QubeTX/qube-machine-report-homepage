@@ -64,7 +64,7 @@ The `dual_stack` result means both IPv4 and IPv6 connectivity were actually veri
 
 For the next step, see [Basic use cases](/nd300/examples), [Advanced use cases](/nd300/advanced), or [DNS changes and recovery](/nd300/recovery).
 
-Checked against [ND-300 v4.1.3](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3).
+Checked against [ND-300 v4.1.4](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.4).
 
 
 ## Incomplete readings

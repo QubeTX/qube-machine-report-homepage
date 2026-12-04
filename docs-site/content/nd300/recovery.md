@@ -82,4 +82,4 @@ Review the report for identifying information before sharing it. Compare the bef
 
 For scripts, `nd300 fix --json` returns structured fields including `outcome`, `iterations`, `applied_actions`, `remaining_failures`, `hard_block`, and `report_path`. JSON output does not remove the confirmation limits described above.
 
-Checked against [ND-300 v4.1.3](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3).
+Checked against [ND-300 v4.1.4](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.4).
