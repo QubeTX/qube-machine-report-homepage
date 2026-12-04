@@ -7,7 +7,7 @@ sidebar:
 
 The package installs `nd300` and the standalone `speedqx` speed test together.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.3; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.4; see [source versions](/sources).
 
 ## Windows
 
@@ -145,7 +145,18 @@ To update a disconnected computer, use the included installer that matches its e
 
 ## Updates and repairs
 
+**Corporate setup succeeded, but the command still reports 3.4.0.** In PowerShell, run `Get-Command nd300.exe -All | Select-Object -ExpandProperty Source`. The old updater checks the executable that launched it. If a separate copy comes first on PATH, it can report 3.4.0 after setup updates the installed copy. Check both programs in the default Corporate folder:
+
+```powershell
+& "$env:LOCALAPPDATA\Programs\nd300\bin\nd300.exe" --version
+& "$env:LOCALAPPDATA\Programs\nd300\bin\speedqx.exe" --version
+```
+
+If your IT team chose a different install folder, use its `bin` directory for both commands. When both versions are current, use that directory for your shortcut or PATH entry. The Corporate MSI now keeps a verified custom location on upgrades from older versions. [Corporate upgrade fix](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.4)
+
 **Setup says this version is not installed.** A repair request needs an existing installation of that exact MSI product. For a first install or major upgrade, run the Global or Corporate MSI normally. For a managed deployment, use `msiexec /i "package.msi"` with the matching package and omit `REINSTALL` and `REINSTALLMODE`. Older packages could report error 2753 for this case. [Windows installer fix](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.3)
+
+**A same-version repair logs error 1316.** Windows remembers the MSI filename used during installation. Updates launched by ND-300 4.1.4 and later use the published filename. If a same-version repair after an older update logs error 1316, give a copy of the checksum-verified MSI for that exact edition and version the source filename shown in the log, then run the repair from that copy.
 
 **Windows Installer opens a list of command options.** Versions 4.1.0 and 4.1.1 can open that dialog when the registered folder contains a space, including the standard Global installation in Program Files. Close the dialog, then open the [MSI for your installed edition](#windows) directly. For a custom installation, select the existing folder. Approve the Windows administrator prompt for a Global install. After setup, run `nd300 --version` and `speedqx --version` to verify both tools. The updater shipped in 4.1.2 corrects this for subsequent updates. [Release notes](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.2)
 

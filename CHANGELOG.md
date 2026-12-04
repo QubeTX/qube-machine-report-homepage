@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.20] - 2026-12-03
+
+### Changed
+
+- Update ND-300 downloads to 4.1.4 and explain how to check a Corporate upgrade that still reports the old version.
+
 ## [1.29.19] - 2026-12-03
 
 ### Fixed

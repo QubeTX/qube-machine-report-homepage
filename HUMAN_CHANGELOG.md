@@ -8,6 +8,10 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 3, 2026 — Corporate Windows updates
+
+- The network diagnostics guide now shows how to check which copy is running when a work computer reports an older version after setup succeeds.
+
 ## December 3, 2026 — Windows installation help
 
 **Improved**
