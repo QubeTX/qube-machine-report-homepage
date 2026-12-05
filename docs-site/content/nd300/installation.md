@@ -7,7 +7,7 @@ sidebar:
 
 The package installs `nd300` and the standalone `speedqx` speed test together.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.4; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against ND-300 4.1.5; see [source versions](/sources).
 
 ## Windows
 
@@ -49,6 +49,8 @@ Extract [nd300-x86_64-pc-windows-msvc.zip](https://github.com/QubeTX/qube-networ
    ```
 
 3. Open a new Terminal afterward and check `nd300 --version`.
+
+If a previous shell install reported `Library not loaded` for `liblzma.5.dylib`, rerun the command above. The installer replaces both commands and prints a verified version and path for each.
 
 ### Apple Installer
 

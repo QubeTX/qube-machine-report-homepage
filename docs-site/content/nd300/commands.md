@@ -80,4 +80,4 @@ DNS changes and the fix flow need administrator privileges. `-y` or `--yes` can 
 
 The older forms remain available: `-d`/`--dns`, `-c`/`--clear-dns`, `-f`/`--fix`, `--update`, and `--uninstall`. Prefer the named commands in new instructions and scripts.
 
-Checked against [ND-300 v4.1.4](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.4).
+Checked against [ND-300 v4.1.5](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.5).

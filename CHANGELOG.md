@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.29.21] - 2026-12-05
+
+### Fixed
+
+- Point ND-300 downloads to 4.1.5 and document how to repair the macOS shell installation after a missing liblzma error.
+
 ## [1.29.20] - 2026-12-03
 
 ### Changed

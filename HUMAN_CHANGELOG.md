@@ -8,6 +8,10 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 5, 2026 — Mac installation
+
+- Fixed the Mac download guidance and added a repair step for anyone whose network diagnostic commands failed to open after setup.
+
 ## December 3, 2026 — Corporate Windows updates
 
 - The network diagnostics guide now shows how to check which copy is running when a work computer reports an older version after setup succeeds.
