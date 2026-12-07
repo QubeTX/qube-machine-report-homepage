@@ -6,6 +6,7 @@ export default function Commands() {
     rows={[
       { command: 'tr300', description: 'Print a system report without saving a file.' },
       { command: 'tr300 fast', description: 'Get a quick report sized to your terminal. You can also use -f or --fast.' },
+      { command: 'tr300 gpu', description: 'See activity, memory and available sensors for each graphics adapter.' },
       { command: 'tr300 --config', description: 'Choose your default report and manage what runs when your terminal opens.' },
       { command: 'tr300 --report', description: 'Save a Markdown report in Downloads. The output shows its location.' },
       { command: 'tr300 --json', description: 'Print structured data for another program.' },

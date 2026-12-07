@@ -47,4 +47,4 @@ Choose **Remove auto-run only** to disable the startup report for your account w
 
 If organization policy blocks a startup profile, you can still run `tr300` or `report` manually where the executable itself is allowed.
 
-Checked against [TR-300 v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0).
+Checked against [TR-300 v5.4.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.0).

@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 7, 2026
+
+### Added
+
+- Choose the right Windows installer for your processor and see how to check the activity and temperature of each graphics card.
+
 ## December 5, 2026 — Mac installation
 
 - Fixed the Mac download guidance and added a repair step for anyone whose network diagnostic commands failed to open after setup.

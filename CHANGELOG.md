@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.30.0] - 2026-12-07
+
+### Added
+
+- Add TR-300 Windows ARM64 installer selection, portable downloads and the GPU diagnostics guide.
+
 ## [1.29.21] - 2026-12-05
 
 ### Fixed

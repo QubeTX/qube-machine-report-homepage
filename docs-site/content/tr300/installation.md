@@ -26,16 +26,18 @@ Once installed, open a new terminal to see the quick startup report. If you want
 
 Choose the scope first: your account or all users. EXE opens a setup wizard; MSI also supports Windows Installer deployment. Keep the existing format and edition when updating unless you intend to change them.
 
-| Install for | MSI | EXE |
-| --- | --- | --- |
-| All users — Global (admin) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-setup.exe) |
-| Your account — Corporate | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate-setup.exe) |
+| Architecture | Scope | MSI | EXE |
+| --- | --- | --- | --- |
+| x64 | All users (Global) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-setup.exe) |
+| x64 | Current user (Corporate) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate-setup.exe) |
+| ARM64 | All users (Global) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-setup.exe) |
+| ARM64 | Current user (Corporate) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-corporate-setup.exe) |
 
-Double-click the chosen file and follow its prompts. These Windows packages are x64; Windows ARM64 is not included. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
+Double-click the chosen file and follow its prompts. Choose x64 for Intel or AMD PCs and ARM64 for Windows on Arm. You can check your processor under Settings → System → About → System type. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
 
 ### Portable Windows copy
 
-Extract [tr300-x86_64-pc-windows-msvc.zip](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.zip), open PowerShell in that folder, and run `./tr300.exe`. Keep `report` beside `tr300`; both commands support the same reports, setup, updates, and removal. A portable copy runs from its extracted folder. It does not create a menu shortcut or make the command available in every terminal folder.
+Extract the [Windows ARM64 ZIP](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc.zip) or [Windows x64 ZIP](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.zip), open PowerShell in that folder, and run `./tr300.exe`. Keep `report` beside `tr300`; both commands support the same reports, setup, updates, and removal. A portable copy runs from its extracted folder. It does not create a menu shortcut or make the command available in every terminal folder.
 
 ## macOS
 

@@ -1,8 +1,16 @@
 import ProductInstall from './ProductInstall'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
+function windowsPackages(target) {
+  const prefix = `tr300-${target}-pc-windows-msvc`
+  return [
+    { edition: 'Corporate', msi: `${prefix}-corporate.msi`, exe: `${prefix}-corporate-setup.exe` },
+    { edition: 'Global', msi: `${prefix}.msi`, exe: `${prefix}-setup.exe` }
+  ]
+}
+
 export default function Install() {
-  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.3.0')
+  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.4.0')
   const unixCommand = "curl -LsSf https://reports.qubetx.com/install.sh | sh"
 
   const platforms = {
@@ -26,18 +34,7 @@ export default function Install() {
       version={version}
       platforms={platforms}
       releaseBase={'https://github.com/QubeTX/qube-machine-report/releases/latest/download'}
-      windowsInstallers={[
-        {
-          edition: 'Corporate',
-          msi: 'tr300-x86_64-pc-windows-msvc-corporate.msi',
-          exe: 'tr300-x86_64-pc-windows-msvc-corporate-setup.exe'
-        },
-        {
-          edition: 'Global',
-          msi: 'tr300-x86_64-pc-windows-msvc.msi',
-          exe: 'tr300-x86_64-pc-windows-msvc-setup.exe'
-        }
-      ]}
+      windowsInstallers={{ x64: windowsPackages('x86_64'), arm64: windowsPackages('aarch64') }}
       macInstaller={{ asset: 'tr300-universal-apple-darwin.pkg', description: 'Signed and notarized for Intel and Apple Silicon. Installs system-wide.' }}
       docs="/docs/tr300/installation"
       installEffect="Installs tr300 and report for your account and enables adaptive reports in new terminals and interactive SSH sessions."

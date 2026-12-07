@@ -23,6 +23,17 @@ tr300 fast
 
 Use `tr300 --config` to change your interactive default or show a one-time full report. `report --config` opens the same menu.
 
+## See which graphics adapter is busy
+
+Run `tr300 gpu` to compare activity across the GPUs in your machine. Several adapters can be busy at once. The command associates each temperature and memory reading with its adapter. The standard and startup reports show a shorter reading when space and sensors allow.
+
+```sh
+tr300 gpu
+tr300 gpu --json
+```
+
+On Apple Silicon the report identifies unified memory. Intel and AMD drivers can expose different sensors. When a driver supplies no reliable value, text output skips the reading and JSON uses `null`.
+
 ## Save a report for support
 
 Reports can include computer, user, and network information. Review the saved file before sharing it.
@@ -57,4 +68,4 @@ This uses simple text characters for borders and removes colored output. The rep
 
 For structured output that another program can read, see [Advanced use cases](/tr300/advanced).
 
-Checked against [TR-300 v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0).
+Checked against [TR-300 v5.4.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.0).

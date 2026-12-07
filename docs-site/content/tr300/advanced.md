@@ -29,6 +29,10 @@ To view the JSON without creating a file, run:
 tr300 --json
 ```
 
+## Read a GPU snapshot
+
+`tr300 gpu --json` returns `schema_version` and a `gpus` array. Each adapter has a name and optional measurements such as `utilization_percent`, `temperature_c`, and `dedicated_used_bytes`. Check for `null` before comparing a sensor to a threshold. An idle adapter can report zero, and a headless machine can return an empty array.
+
 ## Understand missing hardware details
 
 The operating system, hardware, and permissions determine which details TR-300 can read.
@@ -51,4 +55,4 @@ Keep `report` and `tr300` in the same extracted folder. The `report` executable 
 
 If `report` behaves differently from `tr300`, a shell alias or another installation may be taking precedence. See [Troubleshooting](/troubleshooting#wrong-version-or-duplicate-installation) before changing either copy.
 
-Checked against [TR-300 v5.3.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.3.0).
+Checked against [TR-300 v5.4.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.0).
