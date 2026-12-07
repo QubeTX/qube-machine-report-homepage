@@ -16,7 +16,7 @@ function WindowsDownloads({ installers, releaseBase, shortLandscape }) {
   return <div style={{ display: 'grid', gap: '0.25rem', paddingRight: shortLandscape ? '3.5rem' : undefined }}>
     {!Array.isArray(installers) && <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
       Processor
-      <select value={architecture} onChange={event => setArchitecture(event.target.value)}>
+      <select value={architecture} onChange={event => setArchitecture(event.target.value)} style={{ minHeight: '44px' }}>
         <option value="x64">x64 (Intel or AMD)</option>
         <option value="arm64">ARM64 (Windows on Arm)</option>
       </select>
