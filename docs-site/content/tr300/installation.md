@@ -145,6 +145,8 @@ To update a disconnected computer, use the included installer that matches its e
 
 ## Updates and repairs
 
+On Windows on Arm, use the ARM64 installer for the same edition and format as your existing installation. The managed PowerShell installer selects the native architecture for you. For a portable copy, replace the extracted pair with both commands from the new ARM64 ZIP.
+
 `report update` is equivalent to `tr300 update`. Updates need internet. When the existing installation can be verified, the updater keeps its format, edition, account or all-user setting, and location. For example, an MSI installation stays MSI. If installation records conflict or a security policy blocks the update, it keeps the working installation and explains how to continue manually.
 
 ```sh
