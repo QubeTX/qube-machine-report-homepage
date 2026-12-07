@@ -55,4 +55,4 @@ Keep `report` and `tr300` in the same extracted folder. The `report` executable 
 
 If `report` behaves differently from `tr300`, a shell alias or another installation may be taking precedence. See [Troubleshooting](/troubleshooting#wrong-version-or-duplicate-installation) before changing either copy.
 
-Checked against [TR-300 v5.4.1](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.1).
+Checked against [TR-300 v5.4.2](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.2).

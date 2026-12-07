@@ -68,4 +68,4 @@ This uses simple text characters for borders and removes colored output. The rep
 
 For structured output that another program can read, see [Advanced use cases](/tr300/advanced).
 
-Checked against [TR-300 v5.4.1](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.1).
+Checked against [TR-300 v5.4.2](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.2).

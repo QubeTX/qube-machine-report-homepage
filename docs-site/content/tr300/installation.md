@@ -153,6 +153,8 @@ On Windows on Arm, use the ARM64 installer for the same edition and format as yo
 tr300 update
 ```
 
+If a PowerShell-managed 5.3.0 or 5.4.1 update says it restored the old executable, run the official PowerShell installer linked in that update message. If you chose a custom managed folder, first set `TR300_INSTALL_DIR` to the same prefix you used originally. Check both `tr300 --version` and `report --version` afterward.
+
 Running a different official installer yourself requests a new installation choice, including a reinstall or an older version. The change proceeds only when the existing installation is clear and the switch is supported. Conflicting installations or a change between your account and all users may need manual resolution. Keep installation records intact and follow the reported guidance.
 
 The recommended installers enable the startup report automatically. Use `tr300 install` to re-enable it for your account or opt in with Windows Corporate. The installed `report` command works without this setup. See [Shell startup](/tr300/shell-integration).

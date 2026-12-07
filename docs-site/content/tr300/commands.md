@@ -67,4 +67,4 @@ See [Installation](/tr300/installation#updates-and-repairs) before changing an i
 
 For the same full reference, run `report help` or `report --help`. On Unix, TR-300 provides `tr300(1)` and `report(1)` manual pages.
 
-Checked against [TR-300 v5.4.1](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.1).
+Checked against [TR-300 v5.4.2](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.2).
