@@ -10,7 +10,7 @@ function windowsPackages(target) {
 }
 
 export default function Install() {
-  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.4.0')
+  const version = useGitHubVersion('QubeTX/qube-machine-report', '5.4.1')
   const unixCommand = "curl -LsSf https://reports.qubetx.com/install.sh | sh"
 
   const platforms = {
