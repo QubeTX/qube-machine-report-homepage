@@ -14,9 +14,9 @@ function WindowsDownloads({ installers, releaseBase, shortLandscape }) {
   const choices = Array.isArray(installers) ? installers : installers[architecture]
   // The floating back-to-top control occupies the lower-right corner on short phones.
   return <div style={{ display: 'grid', gap: '0.25rem', paddingRight: shortLandscape ? '3.5rem' : undefined }}>
-    {!Array.isArray(installers) && <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+    {!Array.isArray(installers) && <label style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem' }}>
       Processor
-      <select value={architecture} onChange={event => setArchitecture(event.target.value)} style={{ minHeight: '44px' }}>
+      <select value={architecture} onChange={event => setArchitecture(event.target.value)} style={{ minHeight: '44px', maxWidth: '100%', minWidth: 0 }}>
         <option value="x64">x64 (Intel or AMD)</option>
         <option value="arm64">ARM64 (Windows on Arm)</option>
       </select>
