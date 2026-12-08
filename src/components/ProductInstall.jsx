@@ -1,4 +1,4 @@
-import { startTransition, ViewTransition } from 'react'
+import { startTransition, useState, ViewTransition } from 'react'
 import useInstallPlatform from '../hooks/useInstallPlatform'
 import useMediaQuery from '../hooks/useMediaQuery'
 import ActionLink from './ActionLink'
@@ -10,9 +10,18 @@ const headingStyle = { color: 'var(--fg-bone)', fontSize: '1.125rem', lineHeight
 const panelStyle = { minWidth: 0, borderTop: '1px solid var(--line)', paddingTop: 'var(--install-gap)' }
 
 function WindowsDownloads({ installers, releaseBase, shortLandscape }) {
+  const [architecture, setArchitecture] = useState('x64')
+  const choices = Array.isArray(installers) ? installers : installers[architecture]
   // The floating back-to-top control occupies the lower-right corner on short phones.
   return <div style={{ display: 'grid', gap: '0.25rem', paddingRight: shortLandscape ? '3.5rem' : undefined }}>
-    {installers.map(({ edition, exe, msi }) => <div key={edition} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto', alignItems: 'center', gap: '0.5rem' }}>
+    {!Array.isArray(installers) && <label style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem' }}>
+      Processor
+      <select value={architecture} onChange={event => setArchitecture(event.target.value)} style={{ minHeight: '44px', maxWidth: '100%', minWidth: 0 }}>
+        <option value="x64">x64 (Intel or AMD)</option>
+        <option value="arm64">ARM64 (Windows on Arm)</option>
+      </select>
+    </label>}
+    {choices.map(({ edition, exe, msi }) => <div key={edition} style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto', alignItems: 'center', gap: '0.5rem' }}>
       <p><strong style={{ color: 'var(--fg-bone)' }}>{edition}</strong><br />
         <span style={{ color: 'var(--fg-dim)', fontSize: '0.875rem' }}>{edition === 'Global' ? 'All users, admin' : 'User, no admin'}</span>
       </p>

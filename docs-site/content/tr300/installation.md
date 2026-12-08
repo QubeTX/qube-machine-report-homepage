@@ -26,16 +26,18 @@ Once installed, open a new terminal to see the quick startup report. If you want
 
 Choose the scope first: your account or all users. EXE opens a setup wizard; MSI also supports Windows Installer deployment. Keep the existing format and edition when updating unless you intend to change them.
 
-| Install for | MSI | EXE |
-| --- | --- | --- |
-| All users — Global (admin) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-setup.exe) |
-| Your account — Corporate | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate-setup.exe) |
+| Architecture | Scope | MSI | EXE |
+| --- | --- | --- | --- |
+| x64 | All users (Global) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-setup.exe) |
+| x64 | Current user (Corporate) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate-setup.exe) |
+| ARM64 | All users (Global) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-setup.exe) |
+| ARM64 | Current user (Corporate) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc-corporate-setup.exe) |
 
-Double-click the chosen file and follow its prompts. These Windows packages are x64; Windows ARM64 is not included. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
+Double-click the chosen file and follow its prompts. Choose x64 for Intel or AMD PCs and ARM64 for Windows on Arm. You can check your processor under Settings → System → About → System type. If Windows or organization policy blocks installation, keep the error message, check the download source and publisher, and follow your administrator's guidance.
 
 ### Portable Windows copy
 
-Extract [tr300-x86_64-pc-windows-msvc.zip](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.zip), open PowerShell in that folder, and run `./tr300.exe`. Keep `report` beside `tr300`; both commands support the same reports, setup, updates, and removal. A portable copy runs from its extracted folder. It does not create a menu shortcut or make the command available in every terminal folder.
+Extract the [Windows ARM64 ZIP](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-aarch64-pc-windows-msvc.zip) or [Windows x64 ZIP](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.zip), open PowerShell in that folder, and run `./tr300.exe`. Keep `report` beside `tr300`; both commands support the same reports, setup, updates, and removal. A portable copy runs from its extracted folder. It does not create a menu shortcut or make the command available in every terminal folder.
 
 ## macOS
 
@@ -143,11 +145,15 @@ To update a disconnected computer, use the included installer that matches its e
 
 ## Updates and repairs
 
+On Windows on Arm, use the ARM64 installer for the same edition and format as your existing installation. The managed PowerShell installer selects the native architecture for you. For a portable copy, replace the extracted pair with both commands from the new ARM64 ZIP.
+
 `report update` is equivalent to `tr300 update`. Updates need internet. When the existing installation can be verified, the updater keeps its format, edition, account or all-user setting, and location. For example, an MSI installation stays MSI. If installation records conflict or a security policy blocks the update, it keeps the working installation and explains how to continue manually.
 
 ```sh
 tr300 update
 ```
+
+If a PowerShell-managed 5.3.0 or 5.4.1 update says it restored the old executable, run the official PowerShell installer linked in the message. If Windows says the executable is in use, let other running TR-300 commands finish first. For a custom installation, set `TR300_INSTALL_DIR` to your original prefix before running the installer. Check both `tr300 --version` and `report --version` afterward.
 
 Running a different official installer yourself requests a new installation choice, including a reinstall or an older version. The change proceeds only when the existing installation is clear and the switch is supported. Conflicting installations or a change between your account and all users may need manual resolution. Keep installation records intact and follow the reported guidance.
 
