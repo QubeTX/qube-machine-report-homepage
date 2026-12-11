@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 10, 2026
+
+### Improved
+
+- The network diagnostics download page shows the current release while it checks for updates.
+
 ## December 7, 2026
 
 ### Added
