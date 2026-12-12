@@ -84,4 +84,4 @@ Use `sd300 --help` for the command list, `sd300 snapshot --help` for help with a
 
 Use `sd300 --version` or `sd300 -V` to print the installed version. Adding `--help` to an installation command displays help without performing that action.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

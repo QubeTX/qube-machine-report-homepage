@@ -21,6 +21,12 @@ For example, open Processes while reproducing a slowdown, then compare the busy 
 
 To save a record for later, use a [snapshot](/sd300/snapshots).
 
+### Mac controls and sensors
+
+**Overview** shows free space on your startup volume, network download and upload speeds, process and thread counts, chip temperatures and cooling when available. Compare CPU and memory use on the same chart. Choose any card to open its section.
+
+Press **Command–1** through **Command–9** to switch sections, or choose a section in the sidebar. Press **Command–F** to filter its readings. In **Thermals**, select a temperature group to see its individual sensors. Fans show a percentage when the hardware reports a maximum speed. Open **Inspector** for RPM and the source of a reading.
+
 ## Choose what happens when you close the window
 
 ### Windows and macOS
@@ -71,4 +77,4 @@ Use Settings for everyday changes. If you need to locate the saved preferences f
 
 The file keeps shared helper paths, terminal preferences, and desktop preferences in separate sections.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

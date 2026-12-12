@@ -7,7 +7,7 @@ export default function SD300Desktop() {
       introduction="Choose a desktop window or a terminal dashboard. Both use the same monitoring core, with live readings, searchable detail, and explanations of what can and cannot be observed.">
         <SD300Screenshots />
         <p style={{ color: 'var(--body-muted)', fontSize: '1rem', lineHeight: 1.65, maxWidth: '65ch' }}>
-          Both views update and uninstall together. Open the app with <code>sd300 gui</code>. Linux runs the app without a tray.
+          On Mac, start with Overview to check free storage, network speeds and cooling. Select a card to see more. Thermals groups sensors and shows fan speed as a percentage when available. Both views update and uninstall together. Open the app with <code>sd300 gui</code>. Linux runs the app without a tray.
         </p>
     </BodySection>
   )

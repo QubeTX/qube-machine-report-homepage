@@ -74,4 +74,4 @@ Different readings refresh at different intervals. In the documented release, pr
 
 These are collection intervals, not a guarantee that every sensor supplies a fresh value that often. Keep the reading's time and availability in mind when comparing values.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

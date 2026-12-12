@@ -60,4 +60,4 @@ Follow the confirmation prompts. Companions have separate installations; removin
 
 In the terminal monitor, select a drive and press uppercase `A` to review a read that needs administrator privileges. Read the proposed action before accepting it. More permission may unlock a supported reading; it cannot add support for unsupported hardware.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

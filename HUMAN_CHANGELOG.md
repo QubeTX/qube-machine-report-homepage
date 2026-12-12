@@ -8,6 +8,14 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 12, 2026
+
+### Improved
+
+- The desktop guide shows where to find storage, network speeds and cooling on a Mac.
+
+- The system diagnostics page shows the latest version even when the release lookup is unavailable. The Mac guide shows how to find individual temperatures and fan speeds.
+
 ## December 10, 2026
 
 ### Improved

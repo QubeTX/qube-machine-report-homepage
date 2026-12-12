@@ -49,4 +49,4 @@ The installed app opens, or its existing window comes forward. Choose User mode 
 
 In the terminal, press `?` for help and `q` to quit. The [terminal guide](/sd300/terminal) lists all controls.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

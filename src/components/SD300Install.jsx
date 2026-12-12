@@ -2,7 +2,7 @@ import ProductInstall from './ProductInstall'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
 export default function SD300Install() {
-  const version = useGitHubVersion('QubeTX/qube-system-diagnostics', '4.1.0')
+  const version = useGitHubVersion('QubeTX/qube-system-diagnostics', '4.2.0')
   const releaseBase = 'https://github.com/QubeTX/qube-system-diagnostics/releases/latest/download'
   const unixCommand = `curl --proto '=https' --tlsv1.2 -LsSf ${releaseBase}/sd300-cli-installer.sh | sh`
   const platforms = {
