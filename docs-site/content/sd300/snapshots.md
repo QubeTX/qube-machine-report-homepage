@@ -68,8 +68,10 @@ This prints the result without saving a file. The option requires `--json` and i
 
 ## Why a sensor can be missing
 
+On a Mac, the available sensors depend on the model. Open **Thermals** to see the temperatures the computer reports. A stopped fan can show zero. If the Mac reports a fan speed without a maximum, SD-300 shows revolutions per minute (RPM).
+
 Hardware, operating-system support, drivers, and permissions all affect availability. Processor temperature, graphics temperature, other temperature sensors, and fans are separate capabilities. One missing sensor does not invalidate another available reading.
 
 Some Windows readings depend on supported monitoring-software interfaces or vendor firmware. macOS and Linux provide different sources. Administrator privileges can unlock some supported readings, but cannot create support for hardware the tool does not recognize.
 
-Checked against [SD-300 v4.1.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.1.0).
+Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).

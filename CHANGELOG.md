@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.30.2] - 2026-12-12
+
+### Changed
+
+- Update the SD-300 download panel and footer fallbacks to 4.2.0. Document the Mac Overview cards, section shortcuts, thermal groups, fan percentages and Inspector.
+
 ## [1.30.1] - 2026-12-10
 
 ### Changed

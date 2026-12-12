@@ -7,7 +7,7 @@ sidebar:
 
 The recommended installer adds the terminal monitor and desktop app together. You can use either independently. You do not need to run `sd300 install` after the installation command below.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against SD-300 4.1.0; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against SD-300 4.2.0; see [source versions](/sources).
 
 ## Windows
 
