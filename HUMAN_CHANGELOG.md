@@ -12,7 +12,8 @@ For the technical version with versions, file paths, and release details, see CH
 
 ### Improved
 
-- The ND-300 download page shows the new release even when it cannot reach GitHub.
+- The network guide explains why checks finish sooner, when a Wi-Fi reading may be old and how to read signal and noise on a Mac. The download page shows the new release even when it cannot reach GitHub.
+- The machine report guide explains which mode shows processor activity, what a blank drive encryption reading means and how to read graphics activity on a Mac.
 
 ## December 12, 2026
 

@@ -24,7 +24,7 @@ This runs the standard checks without the speed test. The normal `nd300` run inc
 | Public IP | Which address an internet service sees for your connection |
 | Latency | Average ICMP ping in milliseconds across responding hosts. Both `nd300` and `nd300 --fast` show the value and how many hosts replied |
 | Speed test | How quickly data transfers over the tested connection |
-| Port connectivity | Whether connections to selected service ports succeed |
+| Port connectivity | The first destination that accepts a connection for each service. Both destinations must fail before that service is marked unreachable |
 
 A router can respond while the wider internet is unavailable. DNS can fail even when a direct connection works. Read the checks together before choosing a repair.
 
@@ -54,17 +54,25 @@ For example, TLS inspection can be **clear**, **detected**, or **inconclusive**.
 
 A VPN can change the route, public address, and measured speed. Keep that context when comparing results.
 
+## How technician checks run
+
+ND-300 checks the route, sustained packet loss and path MTU while it gathers other details. The packet-loss test still sends the full set of probes. The speed and bufferbloat tests run separately so that one test’s traffic does not affect the other.
+
+On Windows, ND-300 collects driver details in parallel and looks up the names of programs using network connections. On Linux, connections, listening ports and TCP counts can come from one snapshot. The Linux Wi-Fi check uses NetworkManager’s last scan, so a recent move between access points may take time to appear.
+
 ## macOS details
 
 ND-300 distinguishes the route used by a VPN from the underlying wired or wireless connection. It does not count every tunnel as an active physical connection or assume that every `utun` interface is a VPN.
 
-The standard report does not wait for optional Wi-Fi radio details. Technician mode attempts to read them, but a Wi-Fi name hidden by macOS privacy controls stays unavailable. Suppressed system counters are omitted rather than reported as zero.
+The standard report does not wait for optional Wi-Fi radio details. Technician mode attempts to read them, but a Wi-Fi name hidden by macOS privacy controls stays unavailable. The noise floor measures background radio energy in dBm. Subtract it from signal strength to get the signal-to-noise ratio in dB. A signal of −60 dBm and a noise floor of −90 dBm give a ratio of 30 dB.
+
+If macOS limits access to the socket table, connection counts may cover only programs you can see. Missing counters stay blank.
 
 The `dual_stack` result means both IPv4 and IPv6 connectivity were actually verified. DNSSEC is reported as validating only when the valid signed test succeeds and the deliberately invalid test fails.
 
 For the next step, see [Basic use cases](/nd300/examples), [Advanced use cases](/nd300/advanced), or [DNS changes and recovery](/nd300/recovery).
 
-Checked against [ND-300 v4.1.5](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.1.5).
+Checked against [ND-300 v4.2.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.2.2).
 
 
 ## Incomplete readings

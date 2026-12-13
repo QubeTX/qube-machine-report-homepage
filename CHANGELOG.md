@@ -4,11 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.30.4] - 2026-12-13
+
+### Changed
+
+- Update the ND-300 download panel, footer and guides to 4.2.2. Explain when port checks finish, which technician checks run together, and how to interpret Windows process names, Linux Wi-Fi readings and Mac radio measurements.
+
 ## [1.30.3] - 2026-12-13
 
 ### Changed
 
-- Update the ND-300 download panel and footer to show 4.2.2 while the GitHub release request is pending or unavailable.
+- Update the TR-300 download fallback and guides to 5.5.0. Explain Fast CPU sampling, the optional Windows BitLocker reading and device-wide GPU activity on macOS.
 
 ## [1.30.2] - 2026-12-12
 

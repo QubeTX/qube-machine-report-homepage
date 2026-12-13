@@ -21,6 +21,8 @@ To preview what opens with your terminal, run `tr300 --startup`. For a quick rep
 tr300 fast
 ```
 
+Fast skips the CPU usage sample on Windows and Linux. Choose Full when you need to see how busy the processor is.
+
 Use `tr300 --config` to change your interactive default or show a one-time full report. `report --config` opens the same menu.
 
 ## See which graphics adapter is busy
@@ -32,7 +34,7 @@ tr300 gpu
 tr300 gpu --json
 ```
 
-On Apple Silicon the report identifies unified memory. Intel and AMD drivers can expose different sensors. When a driver supplies no reliable value, text output skips the reading and JSON uses `null`.
+On a Mac, the activity percentage covers the whole GPU when the driver supplies a reading that matches a single adapter. Apple Silicon reports also identify unified memory. Intel and AMD drivers can expose different sensors. When a driver supplies no reliable value, text output skips the reading and JSON uses `null`.
 
 ## Save a report for support
 
@@ -68,4 +70,4 @@ This uses simple text characters for borders and removes colored output. The rep
 
 For structured output that another program can read, see [Advanced use cases](/tr300/advanced).
 
-Checked against [TR-300 v5.4.2](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.2).
+Checked against [TR-300 v5.5.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.5.0).
