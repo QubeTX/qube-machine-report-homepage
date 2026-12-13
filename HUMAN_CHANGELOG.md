@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 13, 2026
+
+### Improved
+
+- The ND-300 download page shows the latest release even when it cannot reach GitHub.
+
 ## December 12, 2026
 
 ### Improved

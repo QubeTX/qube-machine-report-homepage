@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.30.3] - 2026-12-13
+
+### Changed
+
+- Update the ND-300 download panel and footer to show 4.2.1 while the GitHub release request is pending or unavailable.
+
 ## [1.30.2] - 2026-12-12
 
 ### Changed
