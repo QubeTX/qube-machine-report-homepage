@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 13, 2026
+
+### Improved
+
+- The machine report guide explains which mode shows processor activity, what a blank drive encryption reading means and how to read graphics activity on a Mac.
+
 ## December 12, 2026
 
 ### Improved
