@@ -7,7 +7,7 @@ sidebar:
 
 The recommended installer adds the terminal monitor and desktop app together. You can use either independently. You do not need to run `sd300 install` after the installation command below.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against SD-300 4.2.0; see [source versions](/sources).
+No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against SD-300 4.2.1; see [source versions](/sources).
 
 ## Windows
 
@@ -164,6 +164,8 @@ The terminal tool and desktop app update together. Updates need internet. When t
 ```sh
 sd300 update
 ```
+
+On a Mac, if `sd300 gui` reports an incomplete installation, run `sd300 update` even if you already have the latest version. It can replace missing app files. When it finishes, run `sd300 gui` to open the repaired app.
 
 Running a different official installer yourself requests a new installation choice, including a reinstall or an older version. The change proceeds only when the existing installation is clear and the switch is supported. Conflicting installations or a change between your account and all users may need manual resolution. Keep installation records intact and follow the reported guidance.
 

@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.30.5] - 2026-12-13
+
+### Changed
+
+- Update the SD-300 download panel, footer and guides to 4.2.1. Explain how to repair an incomplete Mac app, return to a selected process and read Linux CPU totals that include worker threads.
+
 ## [1.30.4] - 2026-12-13
 
 ### Changed

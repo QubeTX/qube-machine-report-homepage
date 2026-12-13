@@ -74,4 +74,4 @@ Hardware, operating-system support, drivers, and permissions all affect availabi
 
 Some Windows readings depend on supported monitoring-software interfaces or vendor firmware. macOS and Linux provide different sources. Administrator privileges can unlock some supported readings, but cannot create support for hardware the tool does not recognize.
 
-Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).
+Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).

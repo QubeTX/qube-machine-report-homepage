@@ -12,6 +12,7 @@ For the technical version with versions, file paths, and release details, see CH
 
 ### Improved
 
+- The system diagnostics guide explains how to restore missing app files on a Mac, return to a program and read the shorter Linux process list. The download page shows the current release even when it cannot reach GitHub.
 - The network guide explains why checks finish sooner, when a Wi-Fi reading may be old and how to read signal and noise on a Mac. The download page shows the new release even when it cannot reach GitHub.
 - The machine report guide explains which mode shows processor activity, what a blank drive encryption reading means and how to read graphics activity on a Mac.
 
