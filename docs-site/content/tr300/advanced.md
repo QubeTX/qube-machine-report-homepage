@@ -38,7 +38,8 @@ tr300 --json
 The operating system, hardware, and permissions determine which details TR-300 can read.
 
 - On Linux, a full report may explain that running with administrator privileges can reveal RAM module details when `dmidecode` is installed. Fast reports do not show this hint.
-- On Windows and macOS, a missing reading does not by itself mean administrator privileges will make it available.
+- On Windows, Full waits up to one second for BitLocker details, or two seconds as administrator. A blank field means the report could not confirm the status. The drive may still be encrypted.
+- On macOS, administrator privileges do not guarantee additional sensor readings.
 - Temperatures appear only when a supported, trusted sensor is available. Encryption status appears when the operating system supplies it.
 
 If you already understand the Linux permission limit and want to hide that reminder, run:
@@ -55,4 +56,4 @@ Keep `report` and `tr300` in the same extracted folder. The `report` executable 
 
 If `report` behaves differently from `tr300`, a shell alias or another installation may be taking precedence. See [Troubleshooting](/troubleshooting#wrong-version-or-duplicate-installation) before changing either copy.
 
-Checked against [TR-300 v5.4.2](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.4.2).
+Checked against [TR-300 v5.5.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.5.0).
