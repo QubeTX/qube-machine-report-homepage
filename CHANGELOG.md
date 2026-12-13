@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Update the ND-300 download panel and footer to show 4.2.1 while the GitHub release request is pending or unavailable.
+- Update the ND-300 download panel and footer to show 4.2.2 while the GitHub release request is pending or unavailable.
 
 ## [1.30.2] - 2026-12-12
 
