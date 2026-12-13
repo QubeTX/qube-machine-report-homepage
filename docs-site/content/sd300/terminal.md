@@ -40,6 +40,8 @@ Read the status with each measurement. **Unavailable** or **unsupported** does n
 
 Use `/` to filter the list and `s` to reverse its sort order. These controls help you inspect activity; they do not stop programs.
 
+On Linux, each process appears once. Its CPU use includes its worker threads, so a shorter list still accounts for their work.
+
 ## Keyboard reference
 
 | Key | Action |
@@ -74,4 +76,4 @@ Different readings refresh at different intervals. In the documented release, pr
 
 These are collection intervals, not a guarantee that every sensor supplies a fresh value that often. Keep the reading's time and availability in mind when comparing values.
 
-Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).
+Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).

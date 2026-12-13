@@ -27,6 +27,8 @@ To save a record for later, use a [snapshot](/sd300/snapshots).
 
 Press **Command–1** through **Command–9** to switch sections, or choose a section in the sidebar. Press **Command–F** to filter its readings. In **Thermals**, select a temperature group to see its individual sensors. Fans show a percentage when the hardware reports a maximum speed. Open **Inspector** for RPM and the source of a reading.
 
+Press **Command–7** to open **Processes**. If you switch away and come back before the next section opens, your filter and selection stay in place. Once another section opens, return to **Processes** and select the program again to inspect it.
+
 ## Choose what happens when you close the window
 
 ### Windows and macOS
@@ -77,4 +79,4 @@ Use Settings for everyday changes. If you need to locate the saved preferences f
 
 The file keeps shared helper paths, terminal preferences, and desktop preferences in separate sections.
 
-Checked against [SD-300 v4.2.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.0).
+Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).
