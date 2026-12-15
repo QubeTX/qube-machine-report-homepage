@@ -16,7 +16,7 @@ export default function ChoiceButton({ active, onClick, children, indicator, con
 
 export function MobileChoices({ label, children }) {
   return <div role="group" aria-label={label} style={{
-    display: 'grid', gridAutoFlow: 'column', gridAutoColumns: 'minmax(0, 1fr)',
+    display: 'grid', gridAutoFlow: 'column', gridAutoColumns: 'minmax(0, 1fr)', minHeight: '52px',
     gap: '1px', background: '#393939', border: '1px solid #555', borderRadius: '4px',
   }}>
     {children}

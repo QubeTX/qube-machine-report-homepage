@@ -191,14 +191,15 @@ shared, leave mobile/unknown clients on the existing default, and never override
 a visitor's manual selection during the mounted page session. Do not require
 storage, permission prompts or remote lookups for this default.
 
-The three product pages share `ProductInstall.jsx`. Design each OS panel to fit
+The three product pages share `ProductInstall.jsx`. On desktop, fit each OS panel
 in one viewport at default text size. Use the available width and height to
 arrange the command, first run, native installers and maintenance. Keep every
 installer choice visible, preserve 44px control targets and link to the per-tool
 guides for details. Allow natural page scrolling when enlarged text needs room.
 
-On phones keep the three installation steps in order, with a full-width
-command and copy button, followed by alternative installers and maintenance.
+On phones give the three main steps room to breathe. Keep the command and
+copy button full width. Put alternative installers and maintenance in separate
+sections below the steps. Let the page scroll instead of compressing the gaps.
 `useMobileLayout` also covers short touch screens in landscape. Keep mobile
 command summaries, sample highlights and screenshot tips aligned with the
 complete desktop references.

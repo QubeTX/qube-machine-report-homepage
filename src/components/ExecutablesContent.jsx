@@ -30,7 +30,7 @@ export default function ExecutablesContent() {
       </p>
     </BodySection>
     <BodySection title="Use the toolkit" introduction={mobile ? 'Follow the computer’s installation policies. Internet tests and updates need a connection.' : 'Follow the destination computer’s security and installation policies. Check the download against its published checksum before installing.'}>
-      {mobile ? <ol style={{ listStyle: 'none', display: 'grid', gap: '1.5rem' }}>
+      {mobile ? <ol style={{ listStyle: 'none', display: 'grid', gap: '2.5rem', marginTop: '2.5rem' }}>
         {[
           ['Verify the ZIP', 'Download the ZIP and compare its checksum before transferring it.'],
           ['Extract the whole folder', 'Open index.html on the destination computer to find your tool and platform.'],
@@ -38,7 +38,7 @@ export default function ExecutablesContent() {
         ].map(([label, description], i) => (
           <li key={label}>
             <StepHeading number={i + 1}>{label}</StepHeading>
-            <p style={{ marginTop: '0.5rem', fontSize: 'var(--body-copy)', color: 'var(--body-muted)' }}>{description}</p>
+            <p style={{ marginTop: '0.75rem', fontSize: 'var(--body-copy)', color: 'var(--body-muted)' }}>{description}</p>
           </li>
         ))}
       </ol> : <ol style={{ display: 'grid', gap: '1.5rem', paddingLeft: '1.5rem', lineHeight: 1.65 }}>

@@ -19,7 +19,7 @@ export default function CopyCommand({ command, compact = false, iconOnly = false
     onMouseEnter={() => setHighlighted(true)} onMouseLeave={() => setHighlighted(false)}
     onFocus={() => setHighlighted(true)} onBlur={() => setHighlighted(false)}
     style={{ display: 'inline-flex', gap: '0.6rem', alignItems: 'center', justifyContent: 'center', flexShrink: 0,
-      minHeight: '44px', minWidth: iconOnly ? '44px' : compact ? '90px' : '158px', padding: iconOnly ? '0.5rem' : '0.6rem 0.9rem', position: 'relative', borderRadius: '2px',
+      minHeight: compact ? '44px' : '54px', minWidth: iconOnly ? '44px' : compact ? '90px' : '158px', padding: iconOnly ? '0.5rem' : '0.6rem 0.9rem', position: 'relative', borderRadius: '2px',
       border: `1px solid ${primary ? 'var(--accent-signal)' : highlighted ? 'var(--fg-bone)' : '#3b3b3b'}`,
       background: primary ? 'var(--accent-signal)' : highlighted ? '#202020' : 'transparent',
       color: iconOnly && status === 'copied' ? 'var(--accent-signal)' : primary ? 'var(--bg-void)' : 'var(--fg-bone)', cursor: 'pointer', fontSize: compact ? '0.875rem' : '1rem', fontWeight: 600,

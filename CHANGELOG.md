@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.31.1] - 2026-12-15
+
+### Changed
+
+- Give the mobile installation steps larger headings and consistent spacing across products and the offline toolkit. Keep the copy button full width and group launch commands by purpose.
+- Separate native downloads and maintenance from the main phone setup flow. Give each Windows edition its own download buttons and preserve all architecture choices.
+
 ## [1.31.0] - 2026-12-15
 
 ### Changed

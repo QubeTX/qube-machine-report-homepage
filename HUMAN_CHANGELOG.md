@@ -12,6 +12,8 @@ For the technical version with versions, file paths, and release details, see CH
 
 ### Improved
 
+- Larger headings and more space between steps make setup easier to follow on a phone.
+- Other downloads and maintenance commands now sit below the main steps so you can tell when setup is complete.
 - Phone pages now walk you through installing and opening each tool. Shorter examples and clearer previews make it easier to find what you need.
 - You can jump to your operating system in each installation guide and read commands on narrow screens.
 - The refreshed offline download includes the latest tools, matching manuals and a machine report for Windows on Arm. The system monitor guide explains how to read its suggestions and inspect a program.
