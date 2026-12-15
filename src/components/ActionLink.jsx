@@ -9,7 +9,7 @@ export default function ActionLink({ href, children, primary = false, compact = 
     onPointerDown={() => setPressed(true)} onPointerUp={() => setPressed(false)} onPointerCancel={() => setPressed(false)}
     style={{
       position: 'relative', isolation: 'isolate', overflow: 'hidden', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: compact ? '44px' : '52px',
-      padding: compact ? '0.375rem 0.625rem' : '0.85rem 1.2rem', borderRadius: '2px', fontFamily: 'var(--font-body)',
+      padding: compact ? '0.375rem 0.625rem' : '0.85rem clamp(0.5rem, calc(10vw - 1.5rem), 1.2rem)', borderRadius: '2px', fontFamily: 'var(--font-body)',
       fontSize: '1rem', fontWeight: 600, lineHeight: 1.4, textAlign: 'center',
       border: `1px solid ${primary ? 'var(--accent-signal)' : highlighted ? 'var(--fg-bone)' : '#555'}`,
       color: primary || highlighted ? 'var(--bg-void)' : 'var(--fg-bone)',

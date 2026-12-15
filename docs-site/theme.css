@@ -102,3 +102,45 @@ nav[aria-label="Featured"] a { display: flex; align-items: center; min-height: 4
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   .docs-site-footer nav a:hover { transform: none; }
 }
+
+@media (max-width: 639px) {
+  #blume-content { padding-inline: clamp(1rem, 5vw, 1.5rem); overflow-wrap: anywhere; }
+  #blume-content h1 { font-size: clamp(2rem, 9vw, 2.5rem); line-height: 1.12; }
+  #blume-content h2 { margin-block: 2rem 0.75rem; font-size: 1.5rem; }
+  #blume-content p:has(> a[href="#windows"]):has(> a[href="#macos"]) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border: 1px solid var(--blume-border);
+    border-radius: 4px;
+    a { display: grid; place-items: center; min-height: 44px; font-size: 0.9375rem; }
+    a + a { border-inline-start: 1px solid var(--blume-border); }
+  }
+  #blume-content .tool-chooser [data-blume-card] > div { padding: 1rem; }
+  #blume-content .tool-chooser a { margin-right: 1rem; }
+  #blume-content .tool-chooser a:last-child { margin-right: 0; }
+  #blume-content :is(ol, ul) { padding-inline-start: 1.25rem; }
+  #blume-content ol > li::marker { color: var(--blume-foreground); font-weight: 700; }
+  #blume-content blume-toc a { display: flex; align-items: center; min-height: 44px; }
+  #blume-content :is(pre.astro-code, pre.astro-code code, pre.astro-code .line) {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  #blume-content .blume-table-scroll :is(th, td) { padding: 0.625rem 0.5rem; line-height: 1.45; }
+  #blume-content .blume-table-scroll a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+  /* Give commands and long filenames the full line. Leave the MSI/EXE
+     download matrices and multi-column comparisons side by side. */
+  #blume-content table:has(th:nth-child(2):last-child),
+  #blume-content table:has(th:nth-child(3):last-child):has(td:nth-child(2) > code):not(:has(td a)) {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody { display: block; }
+    tr { display: grid; gap: 0.25rem; padding: 0.875rem 1rem; border-bottom: 1px solid var(--blume-border); }
+    tr:last-child { border: 0; }
+    td { display: block; padding: 0; border: 0; }
+    td:first-child { font-weight: 600; color: var(--blume-foreground); }
+    td code { white-space: normal; word-break: normal; overflow-wrap: anywhere; }
+  }
+  .docs-site-footer nav { display: grid; gap: 0; }
+}

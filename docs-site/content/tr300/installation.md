@@ -5,9 +5,11 @@ sidebar:
   label: "Installation"
 ---
 
+[Windows](#windows) [macOS](#macos) [Linux](#linux)
+
 Installation adds `tr300` and the equivalent `report` command. The recommended installer automatically enables a startup report for your account. Windows Global and the macOS PKG include setup for other accounts. PowerShell startup follows the execution policy on that machine. Windows Corporate lets each user opt in with `tr300 install`.
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release. The [offline bundle](#offline-installation) is a fixed snapshot. See [source versions](/sources).
+Online installers use the latest release. The [offline ZIP](#offline-installation) has [fixed versions](/sources). Neither needs a compiler.
 
 Once installed, open a new terminal to see the quick startup report. If you want to change what opens, run `tr300 config` and choose **Auto-run report mode**. See [shell startup](/tr300/shell-integration).
 
@@ -24,9 +26,9 @@ Once installed, open a new terminal to see the quick startup report. If you want
 
 ### Download an installer
 
-Choose the scope first: your account or all users. EXE opens a setup wizard; MSI also supports Windows Installer deployment. Keep the existing format and edition when updating unless you intend to change them.
+Choose who can use the tool. EXE opens a setup wizard. MSI also supports Windows Installer deployment. For updates, keep your current edition and format unless you intend to switch.
 
-| Architecture | Scope | MSI | EXE |
+| CPU | Scope | MSI | EXE |
 | --- | --- | --- | --- |
 | x64 | All users (Global) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-setup.exe) |
 | x64 | Current user (Corporate) | [MSI](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate.msi) | [EXE](https://github.com/QubeTX/qube-machine-report/releases/latest/download/tr300-x86_64-pc-windows-msvc-corporate-setup.exe) |
@@ -97,7 +99,7 @@ If the folder name differs, use the name listed by `tar -tf` followed by the arc
 
 ## Offline installation
 
-The offline ZIP contains TR-300 4.5.1. Open its `TR-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `TR-300/Manuals/`.
+The offline ZIP contains TR-300 5.5.0. Open its `TR-300/` folder and choose your operating system and processor. Choose `Windows/x64/` for Intel or AMD, or `Windows/ARM64/` for Windows on Arm. Both have Standard (Global) and Corporate MSI and EXE installers plus a portable ZIP. The matching manual and license are in `TR-300/Manuals/`.
 
 1. On a connected computer, download the [offline ZIP](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip) and its [SHA-256 checksum](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip.sha256). A checksum is a value calculated from a file; matching it helps detect a changed or incomplete download. Compare it using the commands below before transferring the ZIP.
 2. Extract the entire ZIP on the destination computer. Open `index.html` to choose the installer or portable download. This page works without internet.

@@ -1,4 +1,4 @@
-import { useContext, useLayoutEffect, ViewTransition } from 'react'
+import { useContext, ViewTransition } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import ProductNav from './ProductNav'
 import HeroArtwork from './HeroArtwork'
@@ -15,7 +15,6 @@ export default function ProductHero({ product, category, introduction, docs, dow
   const quietEntrance = reduced || navigated
   const mobile = useMediaQuery('(max-width: 767px)')
   const layout = heroLayout(mobile, download)
-  useLayoutEffect(() => { document.title = `QUBETX ${product}` }, [product])
   return <header style={heroFrame}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <div style={heroRows}>

@@ -5,9 +5,11 @@ sidebar:
   label: "Installation"
 ---
 
-The recommended installer adds the terminal monitor and desktop app together. You can use either independently. You do not need to run `sd300 install` after the installation command below.
+[Windows](#windows) [macOS](#macos) [Linux](#linux)
 
-No Rust toolchain or compiler is needed. Online downloads track the latest release; the [offline bundle](#offline-installation) is a fixed snapshot. This guide was checked against SD-300 4.2.1; see [source versions](/sources).
+One command installs both the terminal monitor and the desktop app. You can use either on its own. Skip `sd300 install` after running the command.
+
+Online installers use the latest release. The [offline ZIP](#offline-installation) has [fixed versions](/sources). Neither needs a compiler.
 
 ## Windows
 
@@ -22,7 +24,7 @@ No Rust toolchain or compiler is needed. Online downloads track the latest relea
 
 ### Download an installer
 
-Choose the scope first: your account or all users. EXE opens a setup wizard; MSI also supports Windows Installer deployment. Keep the existing format and edition when updating unless you intend to change them.
+Choose who can use the tool. EXE opens a setup wizard. MSI also supports Windows Installer deployment. For updates, keep your current edition and format unless you intend to switch.
 
 | Install for | MSI | EXE |
 | --- | --- | --- |
@@ -109,7 +111,7 @@ Extract into its own directory, keep the entire `sd300/` tree, and run `./sd300/
 
 ## Offline installation
 
-The offline ZIP contains SD-300 4.1.0. Open its `SD-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `SD-300/Manuals/`.
+The offline ZIP contains SD-300 4.2.2. Open its `SD-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `SD-300/Manuals/`.
 
 1. On a connected computer, download the [offline ZIP](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip) and its [SHA-256 checksum](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip.sha256). A checksum is a value calculated from a file; matching it helps detect a changed or incomplete download. Compare it using the commands below before transferring the ZIP.
 2. Extract the entire ZIP on the destination computer. Open `index.html` to choose the installer or portable download. This page works without internet.

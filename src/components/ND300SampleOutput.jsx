@@ -11,8 +11,11 @@ export default function ND300SampleOutput() {
   const topBorder = '┌' + '─'.repeat(C1) + '┬' + '─'.repeat(C2) + '┬' + '─'.repeat(C3) + '┐'
   const midBorder = '├' + '─'.repeat(C1) + '┼' + '─'.repeat(C2) + '┼' + '─'.repeat(C3) + '┤'
   const botBorder = '└' + '─'.repeat(C1) + '┴' + '─'.repeat(C2) + '┴' + '─'.repeat(C3) + '┘'
-  const row = (cat, status, details) =>
-    '│' + pad(' ' + cat, C1) + '│' + pad(' ' + status, C2) + '│' + pad(' ' + details, C3) + '│'
+  const highlights = []
+  const row = (cat, status, details) => {
+    if (cat !== 'Category') highlights.push([cat, status, details])
+    return '│' + pad(' ' + cat, C1) + '│' + pad(' ' + status, C2) + '│' + pad(' ' + details, C3) + '│'
+  }
   const headerRow = row('Category', 'Status', 'Details')
 
   const titleW = C1 + C2 + C3 + 2
@@ -41,5 +44,5 @@ export default function ND300SampleOutput() {
     '  8 diagnostics completed — 7 OK, 1 Warn, 0 Fail',
   ].join('\n')
 
-  return <SampleReport product="ND-300" output={sampleOutput} note="Illustrative report. Your checks and results depend on the connection and options you choose." />
+  return <SampleReport product="ND-300" output={sampleOutput} highlights={highlights} note="Illustrative report. Your checks and results depend on the connection and options you choose." />
 }

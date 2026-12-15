@@ -8,6 +8,18 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 15, 2026
+
+### Improved
+
+- Phone pages now walk you through installing and opening each tool. Shorter examples and clearer previews make it easier to find what you need.
+- You can jump to your operating system in each installation guide and read commands on narrow screens.
+- The refreshed offline download includes the latest tools, matching manuals and a machine report for Windows on Arm. The system monitor guide explains how to read its suggestions and inspect a program.
+
+### Fixed
+
+- Shared links now show the name of the tool you sent, so you can tell them apart in messages.
+
 ## December 13, 2026
 
 ### Improved

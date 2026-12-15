@@ -10,7 +10,13 @@ export default function SampleOutput() {
     const left = Math.floor((innerWidth - value.length) / 2)
     return `|${' '.repeat(left)}${value}${' '.repeat(innerWidth - left - value.length)}|`
   }
-  const row = (label, value) => `| ${pad(label, labelWidth)} | ${pad(value, dataWidth)} |`
+  const highlights = []
+  const row = (label, value) => {
+    if (['OS', 'ARCH', 'MODEL', 'PROCESSOR', 'CORES', 'MEMORY', 'UPTIME', 'BATTERY'].includes(label)) {
+      highlights.push([label, value])
+    }
+    return `| ${pad(label, labelWidth)} | ${pad(value, dataWidth)} |`
+  }
   const fullDivider = '+'.repeat(width)
   const sectionDivider = `+${'-'.repeat(labelWidth + 2)}+${'-'.repeat(dataWidth + 2)}+`
 
@@ -66,5 +72,5 @@ export default function SampleOutput() {
     sectionDivider,
   ].join('\n')
 
-  return <SampleReport product="TR-300" output={sampleOutput} note="Illustrative report. Actual readings depend on your computer. Normal runs save no file." />
+  return <SampleReport product="TR-300" output={sampleOutput} highlights={highlights} note="Illustrative report. Actual readings depend on your computer. Normal runs save no file." />
 }

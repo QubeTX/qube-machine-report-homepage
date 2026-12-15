@@ -1,5 +1,6 @@
 import { Component, lazy, startTransition, Suspense, useDeferredValue, useEffect, useLayoutEffect, useRef, useState, ViewTransition } from 'react'
 import PageNavigationContext from '../hooks/pageNavigationContext'
+import { pageMetadata } from './productHeroes'
 import HeroSkeleton from './HeroSkeleton'
 
 const loaders = {
@@ -17,6 +18,16 @@ const entryKey = () => `${Date.now()}-${++sequence}`
 function RouteContent({ route }) {
   const Page = pages[route.path] || pages['/']
   useLayoutEffect(() => {
+    if (pages[route.path]) {
+      const { title, url, names, properties } = pageMetadata(route.path)
+      document.title = title
+      document.querySelector('link[rel="canonical"]').href = url
+      for (const [attribute, tags] of [['name', names], ['property', properties]]) {
+        for (const [name, value] of Object.entries(tags)) {
+          document.querySelector(`meta[${attribute}="${name}"]`).content = value
+        }
+      }
+    }
     if (route.initial && !route.hash) return
     let target
     try { target = route.hash ? document.getElementById(decodeURIComponent(route.hash.slice(1))) : null } catch { /* Invalid fragment: use the top of the page. */ }

@@ -79,4 +79,4 @@ Use Settings for everyday changes. If you need to locate the saved preferences f
 
 The file keeps shared helper paths, terminal preferences, and desktop preferences in separate sections.
 
-Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).
+Checked against [SD-300 v4.2.2](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.2).

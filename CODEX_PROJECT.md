@@ -85,6 +85,7 @@ This is a React 19.3 + Vite marketing homepage for the QubeTX 300-series CLI too
 │   │   ├── DocumentationLinks.jsx
 │   │   ├── ProductHero.jsx
 │   │   ├── ProductInstall.jsx
+│   │   ├── StepHeading.jsx
 │   │   ├── SD300Screenshots.jsx
 │   │   ├── BackToTopButton.jsx
 │   │   ├── Commands.jsx
@@ -158,6 +159,12 @@ arrange the command, first run, native installers and maintenance. Keep every
 installer choice visible, preserve 44px control targets and link to the per-tool
 guides for details. Allow natural page scrolling when enlarged text needs room.
 
+On phones keep the three installation steps in order, with a full-width
+command and copy button, followed by alternative installers and maintenance.
+`useMobileLayout` also covers short touch screens in landscape. Keep mobile
+command summaries, sample highlights and screenshot tips aligned with the
+complete desktop references.
+
 Product heroes share `ProductHero.jsx`. Below the artwork and title, each header
 ends with a short serif introduction and two primary navigation choices.
 The shared hero fills the viewport width and uses a viewport-height grid with
@@ -179,13 +186,13 @@ Documentation uses `docs-site/components/SiteFooter.astro` for the same canonica
 
 The active products are TR-300, ND-300 (including SpeedQX), and SD-300. Retired product URLs redirect home and must not be marketed or bundled. Retired installer wrapper URLs are non-mutating error tombstones, so old commands cannot accidentally execute SPA HTML.
 
-`docs-site/` is an independent Blume 2.2.3 package (Astro/React 19), isolated from the React 19.3 marketing app. Install both lockfiles with `npm ci` and `npm ci --prefix docs-site`; Node 22.19+ is required. `npm run build` builds Vite, builds Blume, then copies static documentation into `dist/docs`. Vercel rewrites only known marketing routes; never restore a catch-all that swallows documentation, search data, or assets. `/install-guide` permanently redirects to `/docs#choose-a-tool`.
+`docs-site/` is an independent Blume 2.2.3 package (Astro/React 19), isolated from the React 19.3 marketing app. Install both lockfiles with `npm ci` and `npm ci --prefix docs-site`; Node 22.19+ is required. `npm run build` builds Vite, builds Blume, then copies static documentation into `dist/docs`. Vite uses `productHeroes.js` for route-specific titles, canonical links and sharing metadata in the initial HTML. Keep the corresponding `MarketingRouter.jsx` loader and `vercel.json` trailing-slash rewrite in sync. Vercel serves each entry at its clean URL and rewrites only known marketing routes; never restore a catch-all that swallows documentation, search data, or assets. `/install-guide` permanently redirects to `/docs#choose-a-tool`.
 
 Documentation content is Markdown/MDX under `docs-site/content/`, with typed Blume config and folder metadata. `docs-site/theme.css` is the deliberate exception to marketing inline-style conventions; body and headings use Geist Sans (CSS family `Geist`) and code uses Geist Mono, all from the canonical CDN. Load the manifest-provided stylesheets through `components/SiteFonts.astro` in the PageHeader slot; because Blume appends theme.css after generated CSS, do not put font imports there or recreate hosted font-face declarations. Use `npm run validate --prefix docs-site` and rendered desktop/mobile navigation and search checks when editing docs. Follow the framework's base-path handling: internal content links start at the documentation root, and `deployment.base` adds `/docs`.
 
 Each tool follows Overview, Installation, Commands, Basic use cases, Advanced use cases, then focused guides. Keep introductions about purpose and reader tasks. Define necessary technical terms, explain the expected result of examples, and place relevant data-use, privacy, file-overwrite, and system-change details before the action. Keep exact commands and release limits accurate when simplifying prose.
 
-Check commands and claims against published source tags and CLI help, and record the exact versions in `/docs/sources`. The November 24, 2026 offline snapshot contains TR-300 4.5.1, ND-300 4.0.2, and SD-300 4.1.0. Each product has platform and architecture folders with terminal commands beside each format. Online installers remain versionless. Offline downloads point at `QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip`; the ZIP is a curated, checksummed snapshot containing matching docs and a local start page. Keep the displayed bundle versions pinned to its manifest rather than live product API results. Native installation and hardware acceptance remain distinct from checksum/help/build verification.
+Check commands and claims against published source tags and CLI help, and record the exact versions in `/docs/sources`. The December 15, 2026 offline snapshot (4.1.0) contains TR-300 5.5.0 (including Windows ARM64), ND-300 4.2.2, and SD-300 4.2.2. Each product has platform and architecture folders with terminal commands beside each format. Online installers remain versionless. Offline downloads point at `QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip`; the ZIP is a curated, checksummed snapshot containing matching docs and a local start page. Keep the displayed bundle versions pinned to its manifest rather than live product API results. Native installation and hardware acceptance remain distinct from checksum/help/build verification.
 
 Installation documentation belongs inside each tool at `/docs/tr300/installation`, `/docs/nd300/installation`, and `/docs/sd300/installation`. Keep platform setup, offline instructions, updates, and removal with that tool; do not add a standalone Installation navigation group. Legacy shared installation URLs redirect to the documentation tool chooser.
 

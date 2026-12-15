@@ -12,7 +12,7 @@ Run `sd300` to choose a terminal mode, or open a mode directly with the commands
 | Command | What happens |
 | --- | --- |
 | `sd300` | Asks which terminal mode to open |
-| `sd300 --user` | Opens the terminal monitor with plain-language status |
+| `sd300 --user` | Shows a plain-language status and a suggested next step |
 | `sd300 --tech` | Opens the terminal monitor with detailed readings |
 | `sd300 gui` | Opens the installed desktop app or brings its window forward |
 
@@ -84,4 +84,4 @@ Use `sd300 --help` for the command list, `sd300 snapshot --help` for help with a
 
 Use `sd300 --version` or `sd300 -V` to print the installed version. Adding `--help` to an installation command displays help without performing that action.
 
-Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).
+Checked against [SD-300 v4.2.2](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.2).

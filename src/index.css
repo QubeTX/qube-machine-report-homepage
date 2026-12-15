@@ -28,10 +28,22 @@ main {
   --body-section-space: 4rem;
   --body-heading-size: clamp(2rem, 4vw, 3rem);
   --body-muted: #b8b8b8;
+  --body-copy: 1rem;
+  --body-intro: 1.0625rem;
+  --body-case: uppercase;
+  --body-gap: 2rem;
 }
 
-@media (max-width: 767px) {
-  main { --body-section-space: 3rem; }
+@media (max-width: 767px), (max-width: 960px) and (max-height: 500px) and (pointer: coarse) {
+  main {
+    --body-section-space: 3rem;
+    --body-heading-size: clamp(2rem, 8.7vw, 2.5rem);
+    --body-copy: 0.9375rem;
+    --body-intro: 1rem;
+    --body-case: none;
+    --body-gap: 1.25rem;
+    overflow-wrap: anywhere;
+  }
 }
 
 * {

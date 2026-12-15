@@ -1,6 +1,16 @@
 import { useEffect, useState } from 'react'
+import { useMobileLayout } from '../hooks/useMediaQuery'
 
 export default function BackToTopButton() {
+  const mobile = useMobileLayout()
+  // Keep a way back without covering content or download targets on phones.
+  if (mobile) return <a href="#root" style={{ display: 'flex', minHeight: '52px', alignItems: 'center', justifyContent: 'center', borderTop: '1px solid var(--line)', textDecoration: 'none' }}>
+    Back to top ↑
+  </a>
+  return <FloatingButton />
+}
+
+function FloatingButton() {
   const [isVisible, setIsVisible] = useState(false)
   const [isHovered, setIsHovered] = useState(false)
 

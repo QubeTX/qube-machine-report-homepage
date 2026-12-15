@@ -55,28 +55,16 @@
   ],
   "rewrites": [
     {
-      "source": "/nd300",
-      "destination": "/"
-    },
-    {
       "source": "/nd300/",
-      "destination": "/"
-    },
-    {
-      "source": "/sd300",
-      "destination": "/"
+      "destination": "/nd300"
     },
     {
       "source": "/sd300/",
-      "destination": "/"
-    },
-    {
-      "source": "/executables",
-      "destination": "/"
+      "destination": "/sd300"
     },
     {
       "source": "/executables/",
-      "destination": "/"
+      "destination": "/executables"
     }
   ],
   "installCommand": "npm ci && npm ci --prefix docs-site",

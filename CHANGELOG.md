@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.31.0] - 2026-12-15
+
+### Changed
+
+- Give phone layouts numbered installation steps, full-width platform and copy controls, labeled first runs, shorter command references, sample highlights and focused SD-300 previews. Keep all installer formats accessible.
+- Adapt toolkit instructions, guide navigation, documentation tables and code wrapping to narrow screens.
+- Refresh the pinned offline toolkit to 4.1.0 with TR-300 5.5.0 including Windows ARM64, ND-300 4.2.2 and SD-300 4.2.2. Update SD-300 release fallbacks and document terminal status, filtering and inspector focus.
+
+### Fixed
+
+- Emit separate HTML titles, canonical URLs and Open Graph and Twitter metadata for each marketing route. Synchronize them on client navigation so shared links identify the right product.
+
 ## [1.30.5] - 2026-12-13
 
 ### Changed

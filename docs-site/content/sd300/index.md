@@ -11,7 +11,7 @@ You can use the terminal monitor or the desktop app. Both belong to the same ins
 
 ## What it shows
 
-Nine sections cover the overview, processor, memory, disks, graphics, network, running processes, temperatures, and drivers. **User mode** explains status in plain language. **Technician mode** adds detailed readings and tables.
+Nine sections cover the overview, processor, memory, disks, graphics, network, running processes, temperatures, and drivers. **User mode** shows a short status and suggests what to check next. **Technician mode** adds detailed readings and tables.
 
 Some readings depend on your hardware, drivers, or permissions. SD-300 shows when a reading is unavailable; that does not mean the component is healthy or its value is zero.
 
@@ -38,4 +38,4 @@ For a report you collect once rather than a live view, use `sd300 snapshot` or [
 - [Advanced use cases](/sd300/advanced): export results, check sensor support, and inspect optional tools.
 - [Terminal controls](/sd300/terminal) and [Desktop app](/sd300/desktop): learn the controls for your preferred view.
 
-Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).
+Checked against [SD-300 v4.2.2](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.2).

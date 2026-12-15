@@ -11,7 +11,7 @@ Start the terminal monitor in User mode:
 sd300 --user
 ```
 
-User mode explains status in plain language. Use `sd300 --tech` for more detailed measurements and tables, or `sd300` to choose a mode when you open it.
+User mode starts with a short status and a suggested next step. Overview keeps findings visible while you filter the list. Use `sd300 --tech` for more detailed measurements and tables, or `sd300` to choose a mode when you open it.
 
 ## Find a reading
 
@@ -36,9 +36,9 @@ Read the status with each measurement. **Unavailable** or **unsupported** does n
 1. Press `7` for Processes.
 2. Press `c` to sort by processor use or uppercase `M` for memory.
 3. Use `j` or `k` to select a row, then press `Enter` for details.
-4. Press `Esc` to close the detail panel.
+4. When **[FOCUSED]** appears, the scroll keys move through details. Press `Enter` or `Esc` to return to the list.
 
-Use `/` to filter the list and `s` to reverse its sort order. These controls help you inspect activity; they do not stop programs.
+Long names show their beginning and end. Use `/` to search the full name and `s` to reverse the sort order. These controls help you inspect activity; they do not stop programs.
 
 On Linux, each process appears once. Its CPU use includes its worker threads, so a shorter list still accounts for their work.
 
@@ -76,4 +76,4 @@ Different readings refresh at different intervals. In the documented release, pr
 
 These are collection intervals, not a guarantee that every sensor supplies a fresh value that often. Keep the reading's time and availability in mind when comparing values.
 
-Checked against [SD-300 v4.2.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.1).
+Checked against [SD-300 v4.2.2](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.2).

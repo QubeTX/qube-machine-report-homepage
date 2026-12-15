@@ -10,7 +10,7 @@ const textBar = {
   boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone',
 }
 const actionOutline = {
-  display: 'inline-grid', placeItems: 'center', minHeight: '52px', padding: '0.85rem 1.2rem',
+  display: 'inline-grid', placeItems: 'center', minHeight: '52px', padding: '0.85rem clamp(0.5rem, calc(10vw - 1.5rem), 1.2rem)',
   border: '1px solid var(--line)', borderRadius: '2px', color: 'transparent', fontWeight: 600, lineHeight: 1.4,
 }
 

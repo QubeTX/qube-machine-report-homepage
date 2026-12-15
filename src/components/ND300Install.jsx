@@ -41,10 +41,10 @@ export default function ND300Install() {
       macInstaller={{ asset: 'nd300-universal-apple-darwin.pkg', description: 'Signed and notarized for Intel and Apple Silicon. Installs both commands system-wide.' }}
       docs="/docs/nd300/installation"
       installEffect="Adds nd300 and speedqx to your account."
-      shortEffect="Per user · SpeedQX"
+      shortEffect="Includes SpeedQX for your account."
       firstRun={<>Run <code>nd300 --fast</code> in a new terminal to skip the speed test. Use <code>speedqx</code> to measure internet speed. Speed tests transfer data. Optional M-Lab comparisons require consent to publish the measurement and IP address.</>}
       maintenanceNote="Review the diagnosis before accepting a repair that changes network settings."
-      firstCommands={<code>nd300 --fast</code>}
+      firstCommands={[['Skip speed test', 'nd300 --fast']]}
       firstRunGuide="/docs/nd300/examples"
     />
   )
