@@ -143,3 +143,4 @@ vite.config.ts.timestamp-*
 
 # Exported Claude Code conversation transcripts (may contain private/global config — keep local, never commit)
 disable-sd300-shaughvos.txt
+.DS_Store
