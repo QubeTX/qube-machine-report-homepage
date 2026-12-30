@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.31.4] - 2026-12-30
+
+### Changed
+
+- Show the ND-300 and SpeedQX 4.4.0 startup menus, direct commands and the scope of saved M-Lab permission.
+- Refresh the offline toolkit download, source versions and version fallbacks for 4.4.0.
+
 ## [1.31.3] - 2026-12-30
 
 ### Changed

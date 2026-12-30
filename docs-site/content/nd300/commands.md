@@ -5,7 +5,9 @@ sidebar:
   label: "Commands"
 ---
 
-Run `nd300 --fast` for a connection check without the speed test. Run `nd300` for the standard checks including speed.
+Run `nd300` in a terminal to choose **User**, **Technician** or **Configure**. Press Enter for User or select an option with the arrow keys or numbers 1–3. Esc returns from settings. Q closes the menu without testing.
+
+Any flag or subcommand skips the startup menu. Redirected input or output also skips it. Use `nd300 --user` for a direct summary or `nd300 --fast` to skip the speed test. In SpeedQX, `speedqx --fast` means the same as `speedqx --quick` and starts a speed test.
 
 Speed tests use internet data. The default Quick profile has a 5 GB test-data limit, excluding network overhead and transfers already in progress. Lower it with `--max-bytes` when needed.
 
@@ -40,12 +42,13 @@ Run `nd300 explain` to list the offline reading guides. The release archive also
 
 ## Account settings
 
-Open `nd300 config` or `nd300 --config` to change the interactive technician display, character set, color, and speed-test defaults. Use Left/Right to cycle values or Enter to open a choice. These settings apply to your account. Recovery commands and automated reports use their own options.
+Choose **Configure** in ND-300 or run `nd300 config` (also `nd300 --config`) to change the interactive technician display, character set, color, and speed-test defaults. Use Left/Right to cycle values or Enter to open a choice. Changes are saved for your account and apply when you return to the menu. [SpeedQX sharing](/nd300/speedqx#add-the-optional-m-lab-comparison) is separate. Recovery commands and automated reports use their own options.
 
 ## Diagnostic and output options
 
 | Option | What it does |
 | --- | --- |
+| `--user` | Runs the standard report directly |
 | `-t`, `--tech` | Opens the live technician report in a terminal |
 | `--plain` | Prints the technician report to scrollback |
 | `-t --tui` | Opens the live view even when your settings prefer plain reports |
@@ -80,4 +83,4 @@ DNS changes and the fix flow need administrator privileges. `-y` or `--yes` can 
 
 The older forms remain available: `-d`/`--dns`, `-c`/`--clear-dns`, `-f`/`--fix`, `--update`, and `--uninstall`. Prefer the named commands in new instructions and scripts.
 
-Checked against [ND-300 v4.3.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.1).
+Checked against [ND-300 v4.4.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.4.0).
