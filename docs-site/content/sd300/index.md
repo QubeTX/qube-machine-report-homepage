@@ -40,4 +40,4 @@ For a report you collect once rather than a live view, use `sd300 snapshot` or [
 - [Advanced use cases](/sd300/advanced): export results, check sensor support, and inspect optional tools.
 - [Terminal controls](/sd300/terminal) and [Desktop app](/sd300/desktop): learn the controls for your preferred view.
 
-Checked against [SD-300 v4.3.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.0).
+Checked against [SD-300 v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1).

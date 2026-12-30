@@ -49,7 +49,7 @@ const SizeBadge = ({ children, active, href, title }) => {
 }
 
 export default function SD300Footer() {
-  const version = useGitHubVersion('QubeTX/qube-system-diagnostics', '4.3.0')
+  const version = useGitHubVersion('QubeTX/qube-system-diagnostics', '4.3.1')
 
   return (
     <SiteFooter

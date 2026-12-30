@@ -86,6 +86,6 @@ Fastest repeatable uses a tighter rule. Two positive rates on one route must agr
 
 Ping averages the median idle request time on each qualifying route. Jitter averages the gap between the median and the 95th percentile on each route. Loaded delay compares the same references during transfers and at rest. Failed HTTP requests are counted separately from packet loss.
 
-Read the [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.3.0/docs/METHODOLOGY-v6.md) for the full rules. Keep the method version and qualification labels when comparing saved results.
+Read the [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.3.1/docs/METHODOLOGY-v6.md) for the full rules. Keep the method version and qualification labels when comparing saved results.
 
-Checked against [ND-300 v4.3.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.0).
+Checked against [ND-300 v4.3.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.1).
