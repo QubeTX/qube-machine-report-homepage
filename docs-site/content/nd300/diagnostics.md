@@ -11,7 +11,7 @@ Start with the failed check and the connection you were using when the problem o
 nd300 --fast
 ```
 
-This runs the standard checks without the speed test. The normal `nd300` run includes speed testing. See [SpeedQX](/nd300/speedqx) for its data use and results.
+This runs the standard checks without the speed test. User and Technician include a Quick speed test unless you skip it in Configure or use `--fast`. See [SpeedQX](/nd300/speedqx) for its data use and results.
 
 ## Core checks
 
@@ -22,7 +22,7 @@ This runs the standard checks without the speed test. The normal `nd300` run inc
 | Default gateway | Which router the computer uses to reach other networks |
 | DNS resolution | Whether website names can be translated into network addresses |
 | Public IP | Which address an internet service sees for your connection |
-| Latency | Average ICMP ping in milliseconds across responding hosts. Both `nd300` and `nd300 --fast` show the value and how many hosts replied |
+| Latency | Average ICMP ping in milliseconds across responding hosts. Both `nd300 --user` and `nd300 --fast` show the value and how many hosts replied |
 | Speed test | How quickly data transfers over the tested connection |
 | Port connectivity | The first destination that accepts a connection for each service. Both destinations must fail before that service is marked unreachable |
 
@@ -72,7 +72,7 @@ The `dual_stack` result means both IPv4 and IPv6 connectivity were actually veri
 
 For the next step, see [Basic use cases](/nd300/examples), [Advanced use cases](/nd300/advanced), or [DNS changes and recovery](/nd300/recovery).
 
-Checked against [ND-300 v4.3.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.1).
+Checked against [ND-300 v4.4.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.4.0).
 
 
 ## Incomplete readings

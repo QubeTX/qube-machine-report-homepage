@@ -5,12 +5,12 @@ sidebar:
   label: Source versions
 ---
 
-The TR-300 guides describe the 5.5.0 release and its command help. The ND-300, SpeedQX and SD-300 guides were checked against their 4.3.1 releases and command help on December 30, 2026.
+These guides cover TR-300 5.5.0, ND-300 and SpeedQX 4.4.0, and SD-300 4.3.1. We checked the release files and command help on December 30, 2026.
 
 | Tool | Release | Commit |
 | --- | --- | --- |
 | TR-300 | [v5.5.0](https://github.com/QubeTX/qube-machine-report/releases/tag/v5.5.0) | [cd3c58b](https://github.com/QubeTX/qube-machine-report/tree/cd3c58bfc26a429b0ca1be8cee67fbce7d00c98a) |
-| ND-300 | [v4.3.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.1) | [0507061](https://github.com/QubeTX/qube-network-diagnostics/tree/0507061c31d9bf4fa1f1bd1259aa30cc140c431e) |
+| ND-300 | [v4.4.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.4.0) | [ad34bde](https://github.com/QubeTX/qube-network-diagnostics/tree/ad34bde4984c302da69534741d1e06500cc0a3c1) |
 | SD-300 | [v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1) | [276aba7](https://github.com/QubeTX/qube-system-diagnostics/tree/276aba758136a292070d79112671016878c0b7fe) |
 
 
@@ -18,7 +18,7 @@ The TR-300 guides describe the 5.5.0 release and its command help. The ND-300, S
 
 Online installation commands and download links follow the latest published release. They may install a newer version than the one described here. Check `--version` and `--help` if the behavior differs.
 
-[Offline toolkit 4.3.1](https://github.com/QubeTX/qube-reports-executables/releases/tag/v4.3.1) (December 30, 2026) contains TR-300 5.5.0, ND-300 4.3.1 (including SpeedQX), and SD-300 4.3.1 (terminal and desktop). Its `bundle-manifest.json` records those versions, the source commits, file sizes, and SHA-256 checksums used to verify the files. Its included manuals come from the same releases.
+[Offline toolkit 4.4.0](https://github.com/QubeTX/qube-reports-executables/releases/tag/v4.4.0) (December 30, 2026) contains TR-300 5.5.0, ND-300 4.4.0 (including SpeedQX), and SD-300 4.3.1 (terminal and desktop). Its `bundle-manifest.json` records those versions, the source commits, file sizes, and SHA-256 checksums used to verify the files. Its included manuals come from the same releases.
 
 ## What was checked
 

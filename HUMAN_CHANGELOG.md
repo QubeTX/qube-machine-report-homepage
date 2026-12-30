@@ -12,6 +12,7 @@ For the technical version with versions, file paths, and release details, see CH
 
 ### Improved
 
+- Learn which network command to use, how to start a test directly and where to change sharing. The offline download includes both new menus.
 - The guides explain how to tell when each update finishes. The offline download includes the same tools described in the guides.
 
 ## December 29, 2026

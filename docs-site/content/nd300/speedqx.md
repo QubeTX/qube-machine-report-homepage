@@ -11,7 +11,9 @@ SpeedQX measures download speed, upload speed, and response delay from the compu
 
 Speed tests transfer data. The default Quick test allows up to 90 seconds and 5 GB of test data. These data limits exclude network overhead and may be exceeded by transfers already in progress.
 
-To use the default Quick limits, run `speedqx`. On a metered connection, you can limit the test to 1 GB with this command.
+Run `speedqx` in a terminal to see **Quick**, **Deep** and **Configure**. Press Enter for Quick. Choose Deep for more routes and a second round, up to ten minutes and 20 GB. Configure lets you review [M-Lab sharing](#add-the-optional-m-lab-comparison) without starting a test.
+
+To start directly, use `speedqx --quick` or `speedqx --deep`. Test flags, JSON and redirected runs skip the menu. On a metered connection, you can limit the test to 1 GB with this command.
 
 ```sh
 speedqx --max-bytes 1000000000
@@ -39,7 +41,11 @@ The result describes this device and the paths tested at that time. Wi-Fi, a VPN
 
 ## Add the optional M-Lab comparison
 
-Quick normally compares Cloudflare and Clouvider. M-Lab can take the second slot if you consent to **M-Lab publishing measurement results and IP addresses**. Without consent, the test skips M-Lab entirely.
+Quick normally compares Cloudflare and Clouvider. M-Lab can take the second slot if you consent to **M-Lab publishing measurement results and IP addresses**. M-Lab is off by default.
+
+Choose **Configure** or run `speedqx config`. Select **Allow and save** to opt in or **Off** to revoke permission. Your choice applies only to tests you start from the SpeedQX menu.
+
+ND-300, direct tests, JSON and redirected runs require a separate `--accept-mlab` flag for each run. This example grants permission for one Quick test with a 1 GB limit.
 
 ```sh
 speedqx --accept-mlab --max-bytes 1000000000
@@ -55,7 +61,7 @@ Deep tests additional download routes and reverses the order for a second round.
 speedqx --deep --max-bytes 1000000000
 ```
 
-A lower limit can end the test before every measurement finishes. Add `--accept-mlab` only after accepting the publication described above. Do not combine `--deep` with `--fast`.
+A lower limit can end the test before every measurement finishes. Add `--accept-mlab` only after accepting the publication described above. Use `--deep` on its own without `--quick` or `--fast`.
 
 ## Options
 
@@ -63,7 +69,7 @@ A lower limit can end the test before every measurement finishes. Add `--accept-
 | --- | --- |
 | `--max-bytes <BYTES>` | Sets the test-data limit in bytes |
 | `--deep` | Runs the longer test profile |
-| `--fast` | Explicitly selects Quick, which is already the default |
+| `--quick`, `--fast` | Runs Quick immediately. In ND-300, `--fast` skips the speed test. |
 | `--accept-mlab` | Consents to publication of M-Lab results and IP addresses |
 | `--skip-msak` | Skips the M-Lab test that uses multiple simultaneous transfers |
 | `--json` | Prints structured results for scripts |
@@ -86,6 +92,6 @@ Fastest repeatable uses a tighter rule. Two positive rates on one route must agr
 
 Ping averages the median idle request time on each qualifying route. Jitter averages the gap between the median and the 95th percentile on each route. Loaded delay compares the same references during transfers and at rest. Failed HTTP requests are counted separately from packet loss.
 
-Read the [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.3.1/docs/METHODOLOGY-v6.md) for the full rules. Keep the method version and qualification labels when comparing saved results.
+Read the [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.4.0/docs/METHODOLOGY-v6.md) for the full rules. Keep the method version and qualification labels when comparing saved results.
 
-Checked against [ND-300 v4.3.1](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.1).
+Checked against [ND-300 v4.4.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.4.0).

@@ -2,7 +2,7 @@ import ProductInstall from './ProductInstall'
 import useGitHubVersion from '../hooks/useGitHubVersion'
 
 export default function ND300Install() {
-  const version = useGitHubVersion('QubeTX/qube-network-diagnostics', '4.3.1')
+  const version = useGitHubVersion('QubeTX/qube-network-diagnostics', '4.4.0')
   const unixCommand = "curl -LsSf https://reports.qubetx.com/install-nd300.sh | sh"
 
   const platforms = {
@@ -42,7 +42,7 @@ export default function ND300Install() {
       docs="/docs/nd300/installation"
       installEffect="Adds nd300 and speedqx to your account."
       shortEffect="Includes SpeedQX for your account."
-      firstRun={<>Run <code>nd300 --fast</code> in a new terminal to skip the speed test. Use <code>speedqx</code> to measure internet speed. Speed tests transfer data. Optional M-Lab comparisons require consent to publish the measurement and IP address.</>}
+      firstRun={<>Open <code>nd300</code> for User, Technician or Configure. Open <code>speedqx</code> for Quick, Deep or Configure. Speed tests transfer data. Optional M-Lab comparisons require consent to publish the measurement and IP address.</>}
       maintenanceNote="Review the diagnosis before accepting a repair that changes network settings."
       firstCommands={[['Skip speed test', 'nd300 --fast']]}
       firstRunGuide="/docs/nd300/examples"
