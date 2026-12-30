@@ -4,7 +4,7 @@ const rows = [
   ['Overview', 'See the main readings, findings, and system context together.', 'Main readings and findings.'],
   ['CPU', 'Inspect processor activity, with per-core detail in Technician mode.', 'Processor use and activity per core in Technician mode.'],
   ['Memory', 'Check memory use and the programs using it.', 'Memory use by app.'],
-  ['Disk', 'Read drive health, free space, and available storage details.', 'Drive health and free space.'],
+  ['Disk', 'Check drive health and free space. Find large folders on a drive or connected share.', 'Drive health, free space and folder sizes.'],
   ['GPU', 'Inspect graphics activity, graphics memory, and driver information.', 'Graphics activity, memory and drivers.'],
   ['Network', 'Watch connections, interfaces, and current transfer activity.', 'Connections and transfer speeds.'],
   ['Processes', 'Find running programs with sorting, filtering, and detailed inspection.', 'Sort and filter running apps.'],

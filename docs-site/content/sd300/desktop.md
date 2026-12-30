@@ -29,6 +29,12 @@ Press **Command–1** through **Command–9** to switch sections, or choose a se
 
 Press **Command–7** to open **Processes**. If you switch away and come back before the next section opens, your filter and selection stay in place. Once another section opens, return to **Processes** and select the program again to inspect it.
 
+## Find large folders
+
+Open **Disk → Analyze space**. On a Mac, choose **Disk → Actions → Analyze space**. Select **Local** or **Network**, open a drive or connected share, then navigate to the folder you want. Choose **Scan this folder** to start.
+
+The scan is read-only. Network locations require a connection to the share. Check skipped items before comparing totals. See [how to read folder sizes](/sd300/terminal#find-large-folders) for the difference between file size and allocated space.
+
 ## Choose what happens when you close the window
 
 ### Windows and macOS
@@ -79,4 +85,4 @@ Use Settings for everyday changes. If you need to locate the saved preferences f
 
 The file keeps shared helper paths, terminal preferences, and desktop preferences in separate sections.
 
-Checked against [SD-300 v4.2.2](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.2.2).
+Checked against [SD-300 v4.3.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.0).

@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.31.2] - 2026-12-29
+
+### Changed
+
+- Match the download page, installation guide and source list to offline toolkit 4.3.0 with TR-300 5.5.0, ND-300 and SpeedQX 4.3.0, and SD-300 4.3.0. Correct the ND-300 version in the guide index.
+- Refresh the SD-300 release references and document read-only folder analysis in the terminal and desktop app.
+
 ## [1.31.1] - 2026-12-15
 
 ### Changed
