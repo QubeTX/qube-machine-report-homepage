@@ -30,7 +30,7 @@ const SizeBadge = ({ children, active }) => {
 }
 
 export default function ND300Footer() {
-  const version = useGitHubVersion('QubeTX/qube-network-diagnostics', '4.3.0')
+  const version = useGitHubVersion('QubeTX/qube-network-diagnostics', '4.3.1')
 
   return (
     <SiteFooter

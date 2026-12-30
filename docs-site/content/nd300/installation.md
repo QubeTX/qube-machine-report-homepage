@@ -101,7 +101,7 @@ If the folder name differs, use the name listed by `tar -tf` followed by the arc
 
 ## Offline installation
 
-The offline ZIP contains ND-300 and SpeedQX 4.3.0. Open its `ND-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `ND-300/Manuals/`.
+The offline ZIP contains ND-300 and SpeedQX 4.3.1. Open its `ND-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `ND-300/Manuals/`.
 
 1. On a connected computer, download the [offline ZIP](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip) and its [SHA-256 checksum](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip.sha256). A checksum is a value calculated from a file; matching it helps detect a changed or incomplete download. Compare it using the commands below before transferring the ZIP.
 2. Extract the entire ZIP on the destination computer. Open `index.html` to choose the installer or portable download. This page works without internet.
@@ -148,6 +148,8 @@ You do not need to download a compiler to install these files. Internet tests an
 To update a disconnected computer, use the included installer that matches its existing format and edition. For a portable copy, extract the new release into a separate folder and keep the old copy until the new one works. Keep each release's files together. Read [Updates and repairs](#updates-and-repairs) before changing installation methods.
 
 ## Updates and repairs
+
+Run `nd300 update` or `speedqx update` to update both tools together. The first and last lines name the command you ran. If you’re upgrading from an older version, you’ll see these labels on your next check.
 
 **Corporate setup succeeded, but the command still reports 3.4.0.** In PowerShell, run `Get-Command nd300.exe -All | Select-Object -ExpandProperty Source`. The old updater checks the executable that launched it. If a separate copy comes first on PATH, it can report 3.4.0 after setup updates the installed copy. Check both programs in the default Corporate folder:
 

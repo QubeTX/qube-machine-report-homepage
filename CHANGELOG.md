@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.31.3] - 2026-12-30
+
+### Changed
+
+- Update the download page, guide sources and fallback versions for the 4.3.1 offline toolkit, SD-300, ND-300 and SpeedQX.
+- Explain where to find each tool’s name and result when running several updates in a terminal.
+
 ## [1.31.2] - 2026-12-29
 
 ### Changed

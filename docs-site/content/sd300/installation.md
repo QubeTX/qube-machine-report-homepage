@@ -111,7 +111,7 @@ Extract into its own directory, keep the entire `sd300/` tree, and run `./sd300/
 
 ## Offline installation
 
-The offline ZIP contains the SD-300 4.3.0 terminal monitor and desktop app. Open its `SD-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `SD-300/Manuals/`.
+The offline ZIP contains the SD-300 4.3.1 terminal monitor and desktop app. Open its `SD-300/` folder and choose your operating system and processor. Windows x64 has both Standard (Global) and Corporate editions in MSI and EXE format. The matching manual and license are in `SD-300/Manuals/`.
 
 1. On a connected computer, download the [offline ZIP](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip) and its [SHA-256 checksum](https://github.com/QubeTX/qube-reports-executables/releases/latest/download/qubetx-offline-bundle.zip.sha256). A checksum is a value calculated from a file; matching it helps detect a changed or incomplete download. Compare it using the commands below before transferring the ZIP.
 2. Extract the entire ZIP on the destination computer. Open `index.html` to choose the installer or portable download. This page works without internet.
@@ -161,13 +161,15 @@ To update a disconnected computer, use the included installer that matches its e
 
 ## Updates and repairs
 
+When you run several updates in a row, look for SD-300 at the start of the check and again on the result line. If you’re upgrading from an older version, you’ll see these labels the next time you run the command.
+
 The terminal tool and desktop app update together. Updates need internet. When the existing installation can be verified, the updater keeps its format, edition, account or all-user setting, and location. For example, an MSI installation stays MSI. If installation records conflict or a security policy blocks the update, it keeps the working installation and explains how to continue manually.
 
 ```sh
 sd300 update
 ```
 
-On a Mac, if `sd300 gui` reports an incomplete installation, run `sd300 update` even if you already have the latest version. It can replace missing app files. When it finishes, run `sd300 gui` to open the repaired app.
+On a Mac, if `sd300 gui` reports an incomplete installation, run `sd300 update` even if you already have the latest version. It can restore missing files inside the installed app. If the entire app was moved to the Trash and the installer reports an ownership conflict, put the app back in its original location and try again. Keep the installation records intact. After a successful repair, run `sd300 gui`.
 
 Running a different official installer yourself requests a new installation choice, including a reinstall or an older version. The change proceeds only when the existing installation is clear and the switch is supported. Conflicting installations or a change between your account and all users may need manual resolution. Keep installation records intact and follow the reported guidance.
 

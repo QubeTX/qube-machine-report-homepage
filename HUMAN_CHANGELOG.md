@@ -8,6 +8,12 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 30, 2026
+
+### Improved
+
+- The guides explain how to tell when each update finishes. The offline download includes the same tools described in the guides.
+
 ## December 29, 2026
 
 ### Improved
