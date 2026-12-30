@@ -10,8 +10,8 @@ export default function ND300Commands() {
       { command: 'nd300 -t --plain', description: 'Print the technician report into scrollback.', summary: 'Print the technician report.' },
       { command: 'nd300 explain ping', description: 'Read the offline guide to ping, packet loss, and jitter.', summary: 'Learn about ping and packet loss.' },
       { command: 'nd300 config', description: 'Set display and speed-test preferences for interactive runs.', summary: 'Set display and test preferences.' },
-      { command: 'speedqx', description: 'Run a bounded Quick speed test. Partial and single-source results are labeled.', summary: 'Run a Quick speed test.' },
-      { command: 'speedqx --deep', description: 'Run the longer speed profile, with a five-minute limit.', summary: 'Run a Deep test for up to five minutes.' },
+      { command: 'speedqx', description: 'Run Quick. It rechecks conflicting speeds and flags provisional results.', summary: 'Run a Quick speed test.' },
+      { command: 'speedqx --deep', description: 'Compare more routes in two rounds, with a ten-minute limit.', summary: 'Run a Deep test for up to ten minutes.' },
       { command: 'nd300 --fast --json', description: 'Print structured diagnostics without running the speed test.', summary: 'Print JSON without a speed test.' },
       { command: 'nd300 --help', description: 'See options and recovery commands before requesting a change.', summary: 'List options and recovery commands.' },
     ]} />

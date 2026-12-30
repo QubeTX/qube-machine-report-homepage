@@ -14,7 +14,7 @@ Speed tests use internet data. The default Quick profile has a 5 GB test-data li
 | What you want to do | Command |
 | --- | --- |
 | Check connectivity without testing speed | `nd300 --fast` |
-| Run the standard checks with a 250 MB test-data limit | `nd300 --max-bytes 250000000` |
+| Run the standard checks with a 1 GB test-data limit | `nd300 --max-bytes 1000000000` |
 | Add detailed checks and skip the speed test | `nd300 --tech --fast` |
 | Name a report | `nd300 --fast --title "Office Wi-Fi"` |
 | Print structured results for a script | `nd300 --fast --json` |
@@ -51,7 +51,7 @@ Open `nd300 config` or `nd300 --config` to change the interactive technician dis
 | `-t --tui` | Opens the live view even when your settings prefer plain reports |
 | `--speed` | Includes the speed test even when your settings usually skip it |
 | `--fast` | Skips the speed test; other network checks still run |
-| `--deep` | Selects the longer speed profile, with a five-minute limit |
+| `--deep` | Selects the longer speed profile, with a ten-minute limit |
 | `--max-bytes <BYTES>` | Sets the test-data limit; defaults are 5 GB for Quick and 20 GB for Deep |
 | `--accept-mlab` | Consents to M-Lab publishing measurement results and IP addresses |
 | `-T`, `--title <TITLE>` | Sets the report heading; put a multiword title in quotes |
@@ -80,4 +80,4 @@ DNS changes and the fix flow need administrator privileges. `-y` or `--yes` can 
 
 The older forms remain available: `-d`/`--dns`, `-c`/`--clear-dns`, `-f`/`--fix`, `--update`, and `--uninstall`. Prefer the named commands in new instructions and scripts.
 
-Checked against [ND-300 v4.2.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.2.2).
+Checked against [ND-300 v4.3.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.0).
