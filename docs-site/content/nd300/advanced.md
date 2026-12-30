@@ -31,17 +31,17 @@ nd300 --tech --fast --json > network-check.json
 
 Open the saved file to inspect the results. In a script, keep each check's status with its value. An unavailable result must not become a successful check or a zero measurement.
 
-For speed results, set a data limit appropriate for the connection. This example allows 250 MB of test data, excluding network overhead and transfers already in progress:
+For speed results, set a data limit appropriate for the connection. This example allows 1 GB of test data, excluding network overhead and transfers already in progress.
 
 ```sh
-speedqx --max-bytes 250000000 --json > speed-test.json
+speedqx --max-bytes 1000000000 --json > speed-test.json
 ```
 
-Preserve partial-result and single-source labels. They explain what evidence supports the numbers.
+Keep any partial or provisional labels with the results. They identify missing measurements or speeds that still need verification.
 
 ## Run a longer speed comparison
 
-Deep mode allows up to five minutes and 20 GB of test data by default. You can lower the data limit. Read [SpeedQX](/nd300/speedqx#run-a-longer-test) before running it, especially on a metered connection.
+Deep mode allows up to ten minutes and 20 GB of test data by default. You can lower the data limit. Read [SpeedQX](/nd300/speedqx#run-a-longer-test) before running it, especially on a metered connection.
 
 The optional M-Lab comparison requires consent to public results and IP addresses. The guide explains that choice before showing the command.
 
@@ -51,4 +51,4 @@ DNS translates names such as website addresses into network addresses. If DNS fa
 
 On an organization-managed network, a private DNS server or VPN may be required to reach internal services. Read [DNS changes and recovery](/nd300/recovery) before clearing saved lookups or choosing another server. Start with the specific failure rather than running a broad reset.
 
-Checked against [ND-300 v4.2.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.2.2).
+Checked against [ND-300 v4.3.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.0).

@@ -11,13 +11,13 @@ SpeedQX measures download speed, upload speed, and response delay from the compu
 
 Speed tests transfer data. The default Quick test allows up to 90 seconds and 5 GB of test data. These data limits exclude network overhead and may be exceeded by transfers already in progress.
 
-For a smaller test-data limit of 250 MB, run:
+To use the default Quick limits, run `speedqx`. On a metered connection, you can limit the test to 1 GB with this command.
 
 ```sh
-speedqx --max-bytes 250000000
+speedqx --max-bytes 1000000000
 ```
 
-To use the default Quick limits, run `speedqx`. Press `Ctrl+C` to stop; valid partial results are preserved. A small data limit or an interruption may leave some measurements incomplete.
+Press `Ctrl+C` to stop and keep valid partial results. A fast connection can exhaust a small limit before the test has enough data to report a speed.
 
 ## Read the results
 
@@ -27,26 +27,29 @@ To use the default Quick limits, run `speedqx`. Press `Ctrl+C` to stop; valid pa
 | Upload, in Mbps | How quickly it sends data |
 | Idle latency, in ms | How long a request takes to travel out and back while the connection is not being loaded by the test |
 | Download-loaded or upload-loaded latency | The delay while the test is receiving or sending data |
-| Partial | Some measurements did not finish or qualify for a complete result |
-| Single-source | The headline result relies on one primary test provider |
+| Jitter, in ms | How much slower the slowest few replies are than a typical reply on the same route |
+| Provisional | A speed disagreed with another reading and still needs a matching recheck |
+| Fastest repeatable | The fastest speed supported by separate tests on one route |
+| Unconfirmed | No pair of positive rates on the same route agreed within 10% |
+| Unavailable | The test lacked enough usable data for that reading |
 
-Mbps means megabits per second. Milliseconds (`ms`) measure delay. Higher transfer speed means more data can move per second; lower latency means less delay for the tested requests.
+Mbps means megabits per second. Milliseconds (`ms`) measure delay. Higher transfer speed means more data can move per second. Lower latency means less delay for the tested requests.
 
 The result describes this device and the paths tested at that time. Wi-Fi, a VPN, other traffic, and the test servers can affect it. It does not directly measure the physical capacity of your provider's line.
 
 ## Add the optional M-Lab comparison
 
-Use this option only if you consent to **M-Lab publishing measurement results and IP addresses**. Without consent, the headline result is labeled single-source.
+Quick normally compares Cloudflare and Clouvider. M-Lab can take the second slot if you consent to **M-Lab publishing measurement results and IP addresses**. Without consent, the test skips M-Lab entirely.
 
 ```sh
-speedqx --accept-mlab --max-bytes 250000000
+speedqx --accept-mlab --max-bytes 1000000000
 ```
 
-The test can include M-Lab measurements if they qualify. The smaller data limit may still leave results incomplete.
+If a measurement fails, Quick can still try Clouvider for the missing direction.
 
 ## Run a longer test
 
-Deep mode allows up to five minutes and 20 GB of test data by default. Check your data allowance first. This example lowers the data limit to 1 GB, excluding overhead and transfers already in progress:
+Deep tests additional download routes and reverses the order for a second round. It allows up to ten minutes and 20 GB of test data by default. Check your data allowance first. This example lowers the data limit to 1 GB, excluding overhead and transfers already in progress:
 
 ```sh
 speedqx --deep --max-bytes 1000000000
@@ -71,14 +74,18 @@ A lower limit can end the test before every measurement finishes. Add `--accept-
 
 `speedqx update` or the older `speedqx --update` updates the shared ND-300 installation. See [Updates and repairs](/nd300/installation#updates-and-repairs).
 
-The older `--duration <VALUE>`, `--fastcom-duration <VALUE>`, `--latency-probes <N>`, and `--skip-apple` options are still accepted for compatibility. They do not provide the old timing controls: the current method uses fixed profiles and twelve idle reference probes, and does not include Apple's test.
+The older `--duration`, `--fastcom-duration`, `--latency-probes` and `--skip-apple` options still parse. The selected profile controls timing and targets 20 idle replies per reference in Quick or 40 in Deep.
 
 ## How the measurement is calculated
 
-The documented release uses Methodology v5. It excludes a two-second warm-up, tracks transferred bytes over elapsed time, and takes the median of qualifying primary estimates from Cloudflare and M-Lab MSAK. Each primary provider contributes one estimate. NDT7 is a separate single-stream comparison.
+SpeedQX 6.2 skips the first two seconds of each transfer. It needs at least four usable seconds afterward. Each qualifying network has equal weight. The live display shows a rolling rate in Mbps for the current pass.
 
-A reported repeatable ceiling requires two non-overlapping three-second windows within 10% of each other. This is an observed transfer rate, not a guarantee of line capacity or absolute accuracy. Idle latency uses the median round-trip time to the common Cloudflare reference. Failed HTTP requests are recorded separately; they are not presented as UDP packet loss.
+When speeds differ by more than 20%, Quick rechecks each contributing network in that direction, starting with the slower one. Time and data limits can prevent a recheck. If two complete checks on the same route agree within 20% and both differ from the first rate by more than 20%, the middle of the three rates becomes that network’s result.
 
-For calculation and validity rules, read the published [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.2.2/METHODOLOGY.md). Keep the method version and qualification labels when comparing saved results.
+Fastest repeatable uses a tighter rule. Two positive rates on one route must agree within 10% of the faster rate. With two passes, SpeedQX reports the lower rate. With three, it reports the middle rate if a pair agrees.
 
-Checked against [ND-300 v4.2.2](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.2.2).
+Ping averages the median idle request time on each qualifying route. Jitter averages the gap between the median and the 95th percentile on each route. Loaded delay compares the same references during transfers and at rest. Failed HTTP requests are counted separately from packet loss.
+
+Read the [measurement methodology](https://github.com/QubeTX/qube-network-diagnostics/blob/v4.3.0/docs/METHODOLOGY-v6.md) for the full rules. Keep the method version and qualification labels when comparing saved results.
+
+Checked against [ND-300 v4.3.0](https://github.com/QubeTX/qube-network-diagnostics/releases/tag/v4.3.0).
