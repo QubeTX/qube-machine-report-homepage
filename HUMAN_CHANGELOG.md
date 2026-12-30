@@ -8,6 +8,13 @@ For the technical version with versions, file paths, and release details, see CH
 
 ---
 
+## December 29, 2026
+
+### Improved
+
+- The offline toolkit includes the latest network tests and system monitor. The download page shows exactly which tools you can take to another computer.
+- The guides explain how to find large folders on a drive or connected share without changing your files.
+
 ## December 15, 2026
 
 ### Improved

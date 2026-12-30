@@ -7,12 +7,12 @@ import GuideLink from './GuideLink'
 export default function ExecutablesContent() {
   const mobile = useMobileLayout()
   return <>
-    <BodySection id="tools" title="What’s included" introduction="Toolkit 4.1.0 · December 15, 2026. Installers, portable copies and matching guides.">
+    <BodySection id="tools" title="What’s included" introduction="Toolkit 4.3.0 · December 29, 2026. Installers, portable copies and matching guides.">
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))', gap: mobile ? '1rem' : '2rem' }}>
         {[
           { name: 'TR-300', version: '5.5.0', purpose: 'Read a system report', text: 'Computer specifications and system context, with explicit Markdown and JSON export.', href: '/docs/tr300/installation#offline-installation' },
-          { name: 'ND-300', version: '4.2.2', purpose: 'Investigate a connection', text: 'Network diagnostics and SpeedQX. Local checks work offline. Internet tests need a connection.', href: '/docs/nd300/installation#offline-installation' },
-          { name: 'SD-300', version: '4.2.2', purpose: 'Watch system activity', text: 'Terminal monitoring and the desktop app. The ZIP includes the Microsoft runtime used by the Windows desktop app.', href: '/docs/sd300/installation#offline-installation' },
+          { name: 'ND-300', version: '4.3.0', purpose: 'Investigate a connection', text: 'Network diagnostics and SpeedQX. Local checks work offline. Internet tests need a connection.', href: '/docs/nd300/installation#offline-installation' },
+          { name: 'SD-300', version: '4.3.0', purpose: 'Watch system activity', text: 'Terminal monitoring and the desktop app. The ZIP includes the Microsoft runtime used by the Windows desktop app.', href: '/docs/sd300/installation#offline-installation' },
         ].map(tool => mobile ? <article key={tool.name}>
           <h3><GuideLink row href={tool.href} label={`Install ${tool.name} offline`}>
             <span>{tool.name} <small style={{ color: 'var(--fg-dim)', fontWeight: 400 }}>v{tool.version}</small></span>
