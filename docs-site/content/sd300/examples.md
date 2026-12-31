@@ -27,6 +27,14 @@ You will see readings change as the computer works. A brief peak is different fr
 
 Press `c` to sort by processor use instead. This helps identify which program is active during a slowdown. Inspecting the list does not stop those programs.
 
+## Find folders full of videos
+
+1. In the desktop app, choose **Disk → Analyze space**. Open the folder you want to check and select **Scan folder**.
+2. Change **All types** to **Video**. The results include videos inside subfolders.
+3. Select the largest match. Choose **Show in Finder** on Mac, **Show in Explorer** on Windows or **Open containing folder** on Linux.
+
+See [Find large folders](/sd300/desktop#find-large-folders) to compare the results with the whole drive.
+
 ## Check a drive or temperature
 
 Press `4` for disks or `8` for temperatures, fans, battery, and power readings. Read the status next to each value: an unavailable sensor does not indicate zero temperature or a healthy drive.
@@ -49,4 +57,4 @@ The installed app opens, or its existing window comes forward. Choose User mode 
 
 In the terminal, press `?` for help and `q` to quit. The [terminal guide](/sd300/terminal) lists all controls.
 
-Checked against [SD-300 v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1).
+Checked against [SD-300 v4.4.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.4.0).

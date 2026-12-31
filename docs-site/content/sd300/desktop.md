@@ -25,15 +25,32 @@ To save a record for later, use a [snapshot](/sd300/snapshots).
 
 **Overview** shows free space on your startup volume, network download and upload speeds, process and thread counts, chip temperatures and cooling when available. Compare CPU and memory use on the same chart. Choose any card to open its section.
 
-Press **Command–1** through **Command–9** to switch sections, or choose a section in the sidebar. Press **Command–F** to filter its readings. In **Thermals**, select a temperature group to see its individual sensors. Fans show a percentage when the hardware reports a maximum speed. Open **Inspector** for RPM and the source of a reading.
+Press **Command–1** through **Command–9** to switch sections, or choose a section in the sidebar. Press **Command–F** to filter its readings. In **Thermals**, select a temperature group to see its individual sensors. Fans show a percentage when the hardware reports a maximum speed. Double-click a sensor reading to see its source and any available fan speed in RPM.
 
-Press **Command–7** to open **Processes**. If you switch away and come back before the next section opens, your filter and selection stay in place. Once another section opens, return to **Processes** and select the program again to inspect it.
+Press **Command–7** to open **Processes**. If you return before another section loads, your filter and selection stay in place. Once another section opens, select the program again when you return.
+
+### Reading details on Mac
+
+Select a row and choose **Reading details** (the side panel icon), or double-click the row. Details follow the selected reading beside the table. In a narrow window they move below the list. Close the panel with its **×** button.
+
+Choose **Export** to save a report. In Disk, Network and Drivers, open the **…** menu for exports and other tools.
 
 ## Find large folders
 
-Open **Disk → Analyze space**. On a Mac, choose **Disk → Actions → Analyze space**. Select **Local** or **Network**, open a drive or connected share, then navigate to the folder you want. Choose **Scan this folder** to start.
+Open **Disk → Analyze space**. You start in **Home**. Browsing shows folders without scanning their contents. Choose **Local** for a drive or **Network** for a connected share.
 
-The scan is read-only. Network locations require a connection to the share. Check skipped items before comparing totals. See [how to read folder sizes](/sd300/terminal#find-large-folders) for the difference between file size and allocated space.
+1. Open the folder you want to measure. On Mac, double-click a folder or press **Return**. Use **⌘↑** to go up one level, or click a folder in the path to jump back several levels. **Back** restores the previous view.
+2. Choose **Scan folder**. The largest items appear first. Canceling a scan leaves partial results.
+3. Use **Filter names** to narrow the items listed here. The file type filter uses filename extensions and includes matches inside subfolders.
+4. Select an item and choose **Show in Finder** on Mac or **Show in Explorer** on Windows. On Linux, **Open containing folder** opens its parent directory.
+
+### Read the percentages
+
+On Mac, **Folder** shows how much of the scanned folder each item occupies. With a filter, the chart shows the share of matching results. Select a colored slice to find the corresponding row. **Volume** compares the results with the entire drive, including free space. Small scans start in Folder view.
+
+Windows and Linux show bars for each item’s share of the scan. A drive percentage requires both the drive capacity and a reliable measurement of space on disk.
+
+Scans are read-only and use your existing permissions. Check the skipped counts before comparing totals. See [how to read folder sizes](/sd300/terminal#find-large-folders) for the difference between file size and allocated space.
 
 ## Choose what happens when you close the window
 
@@ -85,4 +102,4 @@ Use Settings for everyday changes. If you need to locate the saved preferences f
 
 The file keeps shared helper paths, terminal preferences, and desktop preferences in separate sections.
 
-Checked against [SD-300 v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1).
+Checked against [SD-300 v4.4.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.4.0).

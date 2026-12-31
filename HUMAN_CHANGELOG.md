@@ -12,8 +12,10 @@ For the technical version with versions, file paths, and release details, see CH
 
 ### Improved
 
+- See how the Mac dashboard shows storage use and reading details. You can switch between the new screenshots on a phone and open each at full size.
+- Follow the desktop and terminal guides to find large folders, filter by file type and open a result in your file manager. The download guide still identifies the earlier edition included in the offline toolkit.
 - Learn which network command to use, how to start a test directly and where to change sharing. The offline download includes both new menus.
-- The guides explain how to tell when each update finishes. The offline download includes the same tools described in the guides.
+- The guides explain how to tell when each update finishes.
 
 ## December 29, 2026
 
