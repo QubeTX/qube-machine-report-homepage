@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.32.0] - 2026-12-30
+
+### Changed
+
+- Refresh the SD-300 gallery with native Mac captures for Overview, Analyze space and inline reading details. Use a two-column mobile selector and each image’s own dimensions.
+- Align the online version, command references and desktop and terminal guides with SD-300 4.4.0. Preserve the SD-300 4.3.1 version in the offline toolkit listing.
+
 ## [1.31.4] - 2026-12-30
 
 ### Changed

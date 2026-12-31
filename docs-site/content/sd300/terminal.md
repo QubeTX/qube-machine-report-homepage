@@ -46,9 +46,10 @@ On Linux, each process appears once. Its CPU use includes its worker threads, so
 
 Press `4` for Disk, then `D` to open the space analyzer. It reads file details using your existing permissions. It never deletes files. A network scan needs a connected share and can generate traffic.
 
-1. Press `L` for local drives or `N` for network storage. Use the arrow keys and `Enter` to open a folder. On a Mac, start at `/System/Volumes/Data` for home folders.
-2. Press `S` to scan the selected location. Press `X` to cancel. A canceled or interrupted scan gives partial totals.
-3. Press `P` to see the path and skipped items. Use `/` to filter the list or `Backspace` to go back.
+1. Press `H` for Home, `L` for local drives or `N` for connected network storage. Select a folder with the arrow keys and press `Enter` to open it. Press `U` for its parent or `Backspace` to restore the previous view.
+2. Press `S` to scan the open folder. Press `X` to cancel or `R` to retry. A canceled or interrupted scan gives partial totals.
+3. Press `T` to cycle through file types, including matches in subfolders. Use `/` to filter the listed names and `Enter` to finish typing.
+4. Press `P` for the path and skipped counts. Press `F` to reveal the selected item in Finder or Explorer, or open its containing folder on Linux. Press `Esc` to leave the analyzer.
 
 Allocated space measures storage used on disk. When a share cannot report that reliably, the whole list uses file sizes instead. Shared data and snapshots can affect how much space you would recover. Folder names and paths from the scan stay out of diagnostic reports.
 
@@ -68,7 +69,7 @@ Allocated space measures storage used on disk. When a share cannot report that r
 | `Space` | Pause the displayed view / return to the newest reading |
 | `f` | Switch between Celsius and Fahrenheit |
 | `r` | Retry information gathering and device discovery |
-| `F` | Open findings, evidence, and next steps |
+| `F` | Open findings outside the analyzer. Inside it, show the selected item in the file manager. |
 | `N` | Open optional network diagnostics and SpeedQX |
 | `D` | Analyze space from Disk |
 | `A` | Review an administrator-level read of the selected drive |
@@ -87,4 +88,4 @@ Different readings refresh at different intervals. In the documented release, pr
 
 These are collection intervals, not a guarantee that every sensor supplies a fresh value that often. Keep the reading's time and availability in mind when comparing values.
 
-Checked against [SD-300 v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1).
+Checked against [SD-300 v4.4.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.4.0).

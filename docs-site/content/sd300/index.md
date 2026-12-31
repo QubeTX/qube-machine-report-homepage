@@ -13,7 +13,7 @@ You can use the terminal monitor or the desktop app. Both belong to the same ins
 
 Nine sections cover the overview, processor, memory, disks, graphics, network, running processes, temperatures, and drivers. **User mode** shows a short status and suggests what to check next. **Technician mode** adds detailed readings and tables.
 
-To find large folders, open **Disk** in the [desktop app](/sd300/desktop#find-large-folders) or press `4` then `D` in the [terminal](/sd300/terminal#find-large-folders).
+Choose **Disk → Analyze space** in the [desktop app](/sd300/desktop#find-large-folders) or press `4` then `D` in the [terminal](/sd300/terminal#find-large-folders). Scan a folder, compare sizes, then filter by file type to see which folders hold the most photos, videos or documents.
 
 Some readings depend on your hardware, drivers, or permissions. SD-300 shows when a reading is unavailable; that does not mean the component is healthy or its value is zero.
 
@@ -40,4 +40,4 @@ For a report you collect once rather than a live view, use `sd300 snapshot` or [
 - [Advanced use cases](/sd300/advanced): export results, check sensor support, and inspect optional tools.
 - [Terminal controls](/sd300/terminal) and [Desktop app](/sd300/desktop): learn the controls for your preferred view.
 
-Checked against [SD-300 v4.3.1](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.3.1).
+Checked against [SD-300 v4.4.0](https://github.com/QubeTX/qube-system-diagnostics/releases/tag/v4.4.0).
